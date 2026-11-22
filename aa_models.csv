@@ -131,7 +131,7 @@
 2026-11-09,"Claude Fable 5.2 (Max, Default Fallback)",Claude Fable 5.2 (max),claude-fable-5-2,Anthropic,False,True,large,,,64.563595756626,,,1831.06,,0.742817423540315,,,,0.677083333333333,0.833333333333333,,0.354285714285714,,,,0.438888888888889,,,,,,,,,
 2026-11-09,"Claude Fable 5.2 (Xhigh, Default Fallback)",Claude Fable 5.2 (xhigh),claude-fable-5-2-xhigh,Anthropic,False,True,large,,,62.2167392403357,,,1750.9,,0.688600556070436,,,,0.65625,0.826666666666667,,0.357142857142857,,,,,,,,,,,,,
 2026-11-09,Muse Ember (Xhigh),Muse Ember (xhigh),muse-ember-xhigh,Meta,False,True,medium,,,34.1149608609788,,,,,,,,,,,,,,,,,,,,,,,,,
-2026-11-09,"Claude Fable 5.2 (Low, Default Fallback)",Claude Fable 5.2 (low),claude-fable-5-2-low,Anthropic,False,True,large,,,53.9249388799182,,,1545.68,,0.597312326227989,,,,0.577546296296296,0.8,,0.294285714285714,,,,,,,,,,,,,
+2026-11-09,"Claude Fable 5.2 (Low, Default Fallback)",Claude Fable 5.2 (low),claude-fable-5-2-low,Anthropic,False,True,large,,,53.9249388799182,,,1545.55,,0.597312326227989,,,,0.577546296296296,0.8,,0.294285714285714,,,,,,,,,,,,,
 2026-11-09,Muse Ember (Max),Muse Ember (max),muse-ember,Meta,False,True,medium,,,36.0212987864912,,,,,,,,,,,,,,,,0.183333333333333,,,,,,,,,
 2026-11-09,"Claude Fable 5.2 (High, Default Fallback)",Claude Fable 5.2 (high),claude-fable-5-2-high,Anthropic,False,True,large,,,61.8218785440284,,,1718.3,,0.661723818350324,,,,0.594907407407407,0.833333333333333,,0.328571428571429,,,,,,,,,,,,,
 2026-11-11,JT-4.1 Flash 236B A21B,JT-4.1 Flash 236B A21B,jt-4-1-flash-236b-a21b,China Mobile,False,True,large,,,18.952876906667,,,,,,,,,,,,,,,,,,,,,,,,,
