@@ -250,10 +250,10 @@
    ]
   }
  ],
- "versionCount": 85,
+ "versionCount": 86,
  "dateRange": [
   "2025-08-05",
-  "2026-11-20"
+  "2026-11-23"
  ],
  "cadence": {
   "n": 13,
@@ -769,7 +769,7 @@
  "tenure": {
   "n": 24,
   "median": 28.0,
-  "mean": 47.3,
+  "mean": 47.7,
   "p25": 6,
   "p75": 56,
   "min": 1,
@@ -900,7 +900,7 @@
    "creator": "Anthropic",
    "from": "2026-11-09",
    "to": null,
-   "days": 11,
+   "days": 14,
    "current": true
   },
   {
@@ -915,7 +915,7 @@
    "creator": "OpenAI",
    "from": "2026-11-17",
    "to": null,
-   "days": 3,
+   "days": 6,
    "current": true
   },
   {
@@ -923,7 +923,7 @@
    "creator": "Google",
    "from": "2026-11-18",
    "to": null,
-   "days": 2,
+   "days": 5,
    "current": true
   },
   {
