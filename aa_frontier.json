@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-26",
+ "generatedAt": "2026-11-27",
  "source": "artificialanalysis.ai",
- "modelCount": 155,
+ "modelCount": 158,
  "dateRange": [
   "2025-08-05",
   "2026-11-23"
@@ -576,6 +576,15 @@
    "name": "NVIDIA Nemotron 3 Nano 4B",
    "creator": "NVIDIA",
    "intel": 1.816,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-04-02",
+   "name": "Gemma 4 26B A4B (Reasoning)",
+   "creator": "Google",
+   "intel": 3.971,
    "open": true,
    "est": null,
    "price": null
@@ -1356,6 +1365,15 @@
   },
   {
    "date": "2026-10-07",
+   "name": "Quasar 1.2 358B (Max, Based on GLM-5.3)",
+   "creator": "Multiverse Computing",
+   "intel": 23.079,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-10-07",
    "name": "Claude Haiku 5.5 (High)",
    "creator": "Anthropic",
    "intel": 29.975,
@@ -1917,6 +1935,15 @@
    "name": "Inkling 2 Mini",
    "creator": "Thinking Machines",
    "intel": 20.132,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-11-23",
+   "name": "ERNIE 5.5 Flash Preview",
+   "creator": "Baidu",
+   "intel": 31.287,
    "open": true,
    "est": null,
    "price": null
