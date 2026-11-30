@@ -23,6 +23,8 @@ Alibaba,2026-08-14,20.1069,,Qwen3.8 27B (Xhigh),qwen3-8-27b,True,True
 Alibaba,2026-08-26,28.474,8.3671,Qwen3.8-Flash-Next,qwen3-8-flash-next,True,True
 Alibaba,2026-09-02,33.6862,5.2122,Qwen3.8 Max (0902),qwen3-8-max,False,True
 Alibaba,2026-11-16,42.7904,9.1042,Qwen4 Max,qwen4-max,False,True
+StepFun,2026-09-18,28.5162,,Step 5 Preview,step-5-preview,True,True
+StepFun,2026-11-30,40.3986,11.8824,Step 5,step-5,False,True
 SpaceXAI,2026-08-12,31.0288,,Grok 4.6 (Xhigh),grok-4-6-xhigh,False,True
 SpaceXAI,2026-09-21,35.3663,4.3375,Grok 4.7 (Xhigh),grok-4-7,False,True
 DeepSeek,2026-08-13,23.0633,,DeepSeek V4 Pro 0813 (Max),deepseek-v4-pro,True,True
