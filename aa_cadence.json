@@ -243,12 +243,24 @@
      "to": "2026-11-18"
     }
    ]
+  },
+  {
+   "month": "2026-12",
+   "n": 0,
+   "median": null,
+   "mean": null,
+   "roll3": 58.5,
+   "frontierEnd": 64.77,
+   "frontierDelta": 0.0,
+   "refreshCount": 0,
+   "refreshModels": [],
+   "events": []
   }
  ],
- "versionCount": 88,
+ "versionCount": 89,
  "dateRange": [
   "2025-08-05",
-  "2026-11-30"
+  "2026-12-01"
  ],
  "cadence": {
   "n": 12,
@@ -748,8 +760,8 @@
  "tenure": {
   "n": 23,
   "median": 30,
-  "mean": 50.7,
-  "p25": 13,
+  "mean": 50.8,
+  "p25": 14,
   "p75": 56,
   "min": 1,
   "max": 267
@@ -847,19 +859,19 @@
    "days": 27
   },
   {
+   "name": "Claude Fable 5.2 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "from": "2026-11-09",
+   "to": null,
+   "days": 22,
+   "current": true
+  },
+  {
    "name": "Gemini 4 Carbon (High)",
    "creator": "Google",
    "from": "2026-10-28",
    "to": "2026-11-18",
    "days": 21
-  },
-  {
-   "name": "Claude Fable 5.2 (Max, Default Fallback)",
-   "creator": "Anthropic",
-   "from": "2026-11-09",
-   "to": null,
-   "days": 21,
-   "current": true
   },
   {
    "name": "Mistral Small 4 (Reasoning)",
@@ -887,7 +899,7 @@
    "creator": "OpenAI",
    "from": "2026-11-17",
    "to": null,
-   "days": 13,
+   "days": 14,
    "current": true
   },
   {
@@ -895,7 +907,7 @@
    "creator": "Google",
    "from": "2026-11-18",
    "to": null,
-   "days": 12,
+   "days": 13,
    "current": true
   },
   {
