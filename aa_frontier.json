@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-02",
+ "generatedAt": "2026-12-04",
  "source": "artificialanalysis.ai",
- "modelCount": 161,
+ "modelCount": 163,
  "dateRange": [
   "2025-08-05",
-  "2026-12-01"
+  "2026-12-03"
  ],
  "frontier": [
   {
@@ -1810,6 +1810,15 @@
   },
   {
    "date": "2026-11-16",
+   "name": "Tencent Hy4 Flash",
+   "creator": "Tencent",
+   "intel": 24.304,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-11-16",
    "name": "Qwen4 Max",
    "creator": "Alibaba",
    "intel": 42.79,
@@ -2002,6 +2011,15 @@
    "name": "Amazon Ergo",
    "creator": "Amazon",
    "intel": 38.021,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-03",
+   "name": "MiniCPM5-15B-A2.5B",
+   "creator": "OpenBMB",
+   "intel": 10.855,
    "open": true,
    "est": null,
    "price": null

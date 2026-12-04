@@ -257,10 +257,10 @@
    "events": []
   }
  ],
- "versionCount": 89,
+ "versionCount": 91,
  "dateRange": [
   "2025-08-05",
-  "2026-12-01"
+  "2026-12-03"
  ],
  "cadence": {
   "n": 12,
@@ -760,8 +760,8 @@
  "tenure": {
   "n": 23,
   "median": 30,
-  "mean": 50.8,
-  "p25": 14,
+  "mean": 51.0,
+  "p25": 15,
   "p75": 56,
   "min": 1,
   "max": 267
@@ -863,7 +863,7 @@
    "creator": "Anthropic",
    "from": "2026-11-09",
    "to": null,
-   "days": 22,
+   "days": 24,
    "current": true
   },
   {
@@ -881,6 +881,14 @@
    "days": 17
   },
   {
+   "name": "GPT-6.2 Astra (Max)",
+   "creator": "OpenAI",
+   "from": "2026-11-17",
+   "to": null,
+   "days": 16,
+   "current": true
+  },
+  {
    "name": "Command A+",
    "creator": "Cohere",
    "from": "2026-05-20",
@@ -888,27 +896,19 @@
    "days": 15
   },
   {
+   "name": "Gemini 4 Neon (Xhigh)",
+   "creator": "Google",
+   "from": "2026-11-18",
+   "to": null,
+   "days": 15,
+   "current": true
+  },
+  {
    "name": "GLM-5.3 (Max)",
    "creator": "Z AI",
    "from": "2026-08-18",
    "to": "2026-09-01",
    "days": 14
-  },
-  {
-   "name": "GPT-6.2 Astra (Max)",
-   "creator": "OpenAI",
-   "from": "2026-11-17",
-   "to": null,
-   "days": 14,
-   "current": true
-  },
-  {
-   "name": "Gemini 4 Neon (Xhigh)",
-   "creator": "Google",
-   "from": "2026-11-18",
-   "to": null,
-   "days": 13,
-   "current": true
   },
   {
    "name": "Grok 4.6 (Xhigh)",

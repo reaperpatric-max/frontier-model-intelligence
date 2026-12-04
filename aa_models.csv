@@ -138,6 +138,7 @@
 2026-11-12,Gemini 4 Hydrogen (Xhigh),Gemini 4 Hydrogen (xhigh),gemini-4-hydrogen,Google,False,True,large,,,54.0707438832693,,,,,,,,,,,,,,,,0.211111111111111,,,,,,,,,
 2026-11-12,Gemini 4 Hydrogen (High),Gemini 4 Hydrogen (high),gemini-4-hydrogen-high,Google,False,True,large,,,50.9891028971506,,,,,,,,,,,,,,,,0.272222222222222,,,,,,,,,
 2026-11-12,Gemini 4 Hydrogen (Medium),Gemini 4 Hydrogen (medium),gemini-4-hydrogen-medium,Google,False,True,large,,,41.1319465982478,,,,,,,,,,,,,,,,0.2,,,,,,,,,
+2026-11-16,Tencent Hy4 Flash,Tencent Hy4 Flash,tencent-hy4-flash,Tencent,True,True,large,,,24.3039032635036,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-16,Qwen4 Max,Qwen4 Max,qwen4-max,Alibaba,False,True,large,,,42.7904442277464,,,1806.49,,,,,,,,,,,,,0.194444444444444,0.591445427728614,,0.4625,0.4852282900626679,,,,,
 2026-11-17,GPT-6.2 Sol (Xhigh),GPT-6.2 Sol (xhigh),gpt-6-2-sol-xhigh,OpenAI,False,True,large,,,55.6340966236337,,,,,,,,,,,,,,,,0.35,,,0.5375,0.26320501342882724,,,,,
 2026-11-17,GPT-6.2 Astra (Xhigh),GPT-6.2 Astra (xhigh),gpt-6-2-astra-xhigh,OpenAI,False,True,large,,,61.762252739159,,,,,,,,,,,0.879190751445087,,,,,0.377777777777778,,,0.625,0.25335720680393914,,,,,
@@ -160,3 +161,4 @@
 2026-11-29,Mi:dm K 3.0 Pro,Mi:dm K 3.0 Pro,midm-k-3-0-pro,Korea Telecom,False,True,medium,,,10.5827920201779,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-11-30,Step 5,Step 5,step-5,StepFun,False,True,large,,,40.3986490634184,,,,,,,,,,,0.760115606936416,,,,,0.327777777777778,,,,,,,,,
 2026-12-01,Amazon Ergo,Amazon Ergo,amazon-ergo,Amazon,True,True,large,,,38.0205690673569,,,,,,,,,,,,,,,,0.305555555555556,,,,,,,,,
+2026-12-03,MiniCPM5-15B-A2.5B,MiniCPM5-15B-A2.5B,minicpm5-15b-a2-5b,OpenBMB,True,True,small,,,10.8546812447609,,,,,,,,,,,,,,,,0.0611111111111111,,,,,,,,,
