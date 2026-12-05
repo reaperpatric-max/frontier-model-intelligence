@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-04",
+ "generatedAt": "2026-12-05",
  "source": "artificialanalysis.ai",
- "modelCount": 163,
+ "modelCount": 166,
  "dateRange": [
   "2025-08-05",
-  "2026-12-03"
+  "2026-12-04"
  ],
  "frontier": [
   {
@@ -297,6 +297,38 @@
     "isReasoning": true
    }
   ],
+  "MiniMax": [
+   {
+    "date": "2026-06-01",
+    "intelligenceIndex": 19.0484,
+    "deltaVsPrevStep": null,
+    "model": "MiniMax-M3",
+    "slug": "minimax-m3",
+    "creator": "MiniMax",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-10-19",
+    "intelligenceIndex": 29.0595,
+    "deltaVsPrevStep": 10.0111,
+    "model": "MiniMax-M3.1-Flash",
+    "slug": "minimax-m3-1-flash",
+    "creator": "MiniMax",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-03",
+    "intelligenceIndex": 46.6983,
+    "deltaVsPrevStep": 17.6388,
+    "model": "MiniMax-M4",
+    "slug": "minimax-m4",
+    "creator": "MiniMax",
+    "isOpenWeights": false,
+    "isReasoning": true
+   }
+  ],
   "Kimi": [
    {
     "date": "2026-07-16",
@@ -357,6 +389,28 @@
     "model": "Qwen4 Max",
     "slug": "qwen4-max",
     "creator": "Alibaba",
+    "isOpenWeights": false,
+    "isReasoning": true
+   }
+  ],
+  "Z AI": [
+   {
+    "date": "2026-08-18",
+    "intelligenceIndex": 31.5524,
+    "deltaVsPrevStep": null,
+    "model": "GLM-5.3 (Max)",
+    "slug": "glm-5-3",
+    "creator": "Z AI",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-02",
+    "intelligenceIndex": 41.6819,
+    "deltaVsPrevStep": 10.1295,
+    "model": "GLM-5.4 (Max)",
+    "slug": "glm-5-4",
+    "creator": "Z AI",
     "isOpenWeights": false,
     "isReasoning": true
    }
@@ -455,28 +509,6 @@
     "model": "Inkling 2 Small",
     "slug": "inkling-2-small",
     "creator": "Thinking Machines",
-    "isOpenWeights": true,
-    "isReasoning": true
-   }
-  ],
-  "MiniMax": [
-   {
-    "date": "2026-06-01",
-    "intelligenceIndex": 19.0484,
-    "deltaVsPrevStep": null,
-    "model": "MiniMax-M3",
-    "slug": "minimax-m3",
-    "creator": "MiniMax",
-    "isOpenWeights": true,
-    "isReasoning": true
-   },
-   {
-    "date": "2026-10-19",
-    "intelligenceIndex": 29.0595,
-    "deltaVsPrevStep": 10.0111,
-    "model": "MiniMax-M3.1-Flash",
-    "slug": "minimax-m3-1-flash",
-    "creator": "MiniMax",
     "isOpenWeights": true,
     "isReasoning": true
    }
@@ -2016,10 +2048,37 @@
    "price": null
   },
   {
+   "date": "2026-12-02",
+   "name": "GLM-5.4 (Max)",
+   "creator": "Z AI",
+   "intel": 41.682,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-03",
+   "name": "MiniMax-M4",
+   "creator": "MiniMax",
+   "intel": 46.698,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
    "date": "2026-12-03",
    "name": "MiniCPM5-15B-A2.5B",
    "creator": "OpenBMB",
    "intel": 10.855,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Qwen4 35B A3B (Xhigh)",
+   "creator": "Alibaba",
+   "intel": 24.715,
    "open": true,
    "est": null,
    "price": null

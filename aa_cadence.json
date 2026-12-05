@@ -257,10 +257,10 @@
    "events": []
   }
  ],
- "versionCount": 91,
+ "versionCount": 94,
  "dateRange": [
   "2025-08-05",
-  "2026-12-03"
+  "2026-12-04"
  ],
  "cadence": {
   "n": 12,
@@ -760,7 +760,7 @@
  "tenure": {
   "n": 23,
   "median": 30,
-  "mean": 51.0,
+  "mean": 51.2,
   "p25": 15,
   "p75": 56,
   "min": 1,
@@ -863,7 +863,7 @@
    "creator": "Anthropic",
    "from": "2026-11-09",
    "to": null,
-   "days": 24,
+   "days": 25,
    "current": true
   },
   {
@@ -885,6 +885,14 @@
    "creator": "OpenAI",
    "from": "2026-11-17",
    "to": null,
+   "days": 17,
+   "current": true
+  },
+  {
+   "name": "Gemini 4 Neon (Xhigh)",
+   "creator": "Google",
+   "from": "2026-11-18",
+   "to": null,
    "days": 16,
    "current": true
   },
@@ -894,14 +902,6 @@
    "from": "2026-05-20",
    "to": "2026-06-04",
    "days": 15
-  },
-  {
-   "name": "Gemini 4 Neon (Xhigh)",
-   "creator": "Google",
-   "from": "2026-11-18",
-   "to": null,
-   "days": 15,
-   "current": true
   },
   {
    "name": "GLM-5.3 (Max)",
