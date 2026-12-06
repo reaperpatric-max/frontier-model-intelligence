@@ -257,10 +257,10 @@
    "events": []
   }
  ],
- "versionCount": 94,
+ "versionCount": 95,
  "dateRange": [
   "2025-08-05",
-  "2026-12-04"
+  "2026-12-05"
  ],
  "cadence": {
   "n": 12,
@@ -760,7 +760,7 @@
  "tenure": {
   "n": 23,
   "median": 30,
-  "mean": 51.2,
+  "mean": 51.3,
   "p25": 15,
   "p75": 56,
   "min": 1,
@@ -863,7 +863,7 @@
    "creator": "Anthropic",
    "from": "2026-11-09",
    "to": null,
-   "days": 25,
+   "days": 26,
    "current": true
   },
   {
@@ -874,6 +874,14 @@
    "days": 21
   },
   {
+   "name": "GPT-6.2 Astra (Max)",
+   "creator": "OpenAI",
+   "from": "2026-11-17",
+   "to": null,
+   "days": 18,
+   "current": true
+  },
+  {
    "name": "Mistral Small 4 (Reasoning)",
    "creator": "Mistral",
    "from": "2026-03-16",
@@ -881,19 +889,11 @@
    "days": 17
   },
   {
-   "name": "GPT-6.2 Astra (Max)",
-   "creator": "OpenAI",
-   "from": "2026-11-17",
-   "to": null,
-   "days": 17,
-   "current": true
-  },
-  {
    "name": "Gemini 4 Neon (Xhigh)",
    "creator": "Google",
    "from": "2026-11-18",
    "to": null,
-   "days": 16,
+   "days": 17,
    "current": true
   },
   {

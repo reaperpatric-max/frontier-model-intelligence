@@ -165,3 +165,4 @@
 2026-12-03,MiniMax-M4,MiniMax-M4,minimax-m4,MiniMax,False,True,large,,,46.6982704751241,,,,,,,,,,,0.814450867052023,,,,,0.338888888888889,,,,,,,,,
 2026-12-03,MiniCPM5-15B-A2.5B,MiniCPM5-15B-A2.5B,minicpm5-15b-a2-5b,OpenBMB,True,True,small,,,10.8546812447609,,,,,,,,,,,,,,,,0.0611111111111111,,,,,,,,,
 2026-12-04,Qwen4 35B A3B (Xhigh),Qwen4 35B A3B (xhigh),qwen4-35b-a3b,Alibaba,True,True,small,,,24.714610711491,,,,,,,,,,,0.763005780346821,,,,,0.0555555555555556,,,,,,,,,
+2026-12-05,Ling 3.2 Flash,Ling 3.2 Flash,ling-3-2-flash,InclusionAI,False,True,large,,,32.6594496648168,,,,,,,,,,,,,,,,0.116666666666667,,,,,,,,,

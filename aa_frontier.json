@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-05",
+ "generatedAt": "2026-12-06",
  "source": "artificialanalysis.ai",
- "modelCount": 166,
+ "modelCount": 167,
  "dateRange": [
   "2025-08-05",
-  "2026-12-04"
+  "2026-12-05"
  ],
  "frontier": [
   {
@@ -455,6 +455,28 @@
     "model": "Grok 4.7 (Xhigh)",
     "slug": "grok-4-7",
     "creator": "SpaceXAI",
+    "isOpenWeights": false,
+    "isReasoning": true
+   }
+  ],
+  "InclusionAI": [
+   {
+    "date": "2026-10-22",
+    "intelligenceIndex": 29.6547,
+    "deltaVsPrevStep": null,
+    "model": "Ling 3.1 Flash 1019",
+    "slug": "ling-3-1-flash",
+    "creator": "InclusionAI",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-05",
+    "intelligenceIndex": 32.6594,
+    "deltaVsPrevStep": 3.0047,
+    "model": "Ling 3.2 Flash",
+    "slug": "ling-3-2-flash",
+    "creator": "InclusionAI",
     "isOpenWeights": false,
     "isReasoning": true
    }
@@ -2080,6 +2102,15 @@
    "creator": "Alibaba",
    "intel": 24.715,
    "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-05",
+   "name": "Ling 3.2 Flash",
+   "creator": "InclusionAI",
+   "intel": 32.659,
+   "open": false,
    "est": null,
    "price": null
   }
