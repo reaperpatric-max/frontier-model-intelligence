@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-07",
+ "generatedAt": "2026-12-08",
  "source": "artificialanalysis.ai",
- "modelCount": 167,
+ "modelCount": 169,
  "dateRange": [
   "2025-08-05",
   "2026-12-05"
@@ -322,7 +322,7 @@
     "date": "2026-12-03",
     "intelligenceIndex": 46.6983,
     "deltaVsPrevStep": 17.6388,
-    "model": "MiniMax-M4",
+    "model": "MiniMax-M4 (Max)",
     "slug": "minimax-m4",
     "creator": "MiniMax",
     "isOpenWeights": false,
@@ -477,7 +477,7 @@
     "model": "Ling 3.2 Flash",
     "slug": "ling-3-2-flash",
     "creator": "InclusionAI",
-    "isOpenWeights": false,
+    "isOpenWeights": true,
     "isReasoning": true
    }
   ],
@@ -2071,6 +2071,24 @@
   },
   {
    "date": "2026-12-02",
+   "name": "GLM-5.4 (Low)",
+   "creator": "Z AI",
+   "intel": 31.019,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-02",
+   "name": "GLM-5.4 (High)",
+   "creator": "Z AI",
+   "intel": 35.856,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-02",
    "name": "GLM-5.4 (Max)",
    "creator": "Z AI",
    "intel": 41.682,
@@ -2080,7 +2098,7 @@
   },
   {
    "date": "2026-12-03",
-   "name": "MiniMax-M4",
+   "name": "MiniMax-M4 (Max)",
    "creator": "MiniMax",
    "intel": 46.698,
    "open": false,
@@ -2110,7 +2128,7 @@
    "name": "Ling 3.2 Flash",
    "creator": "InclusionAI",
    "intel": 32.659,
-   "open": false,
+   "open": true,
    "est": null,
    "price": null
   }
