@@ -257,10 +257,10 @@
    "events": []
   }
  ],
- "versionCount": 95,
+ "versionCount": 98,
  "dateRange": [
   "2025-08-05",
-  "2026-12-05"
+  "2026-12-10"
  ],
  "cadence": {
   "n": 12,
@@ -759,8 +759,8 @@
  ],
  "tenure": {
   "n": 23,
-  "median": 30,
-  "mean": 51.3,
+  "median": 31,
+  "mean": 52.0,
   "p25": 15,
   "p75": 56,
   "min": 1,
@@ -845,6 +845,14 @@
    "days": 34
   },
   {
+   "name": "Claude Fable 5.2 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "from": "2026-11-09",
+   "to": null,
+   "days": 31,
+   "current": true
+  },
+  {
    "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
    "creator": "Anthropic",
    "from": "2026-09-28",
@@ -859,11 +867,19 @@
    "days": 27
   },
   {
-   "name": "Claude Fable 5.2 (Max, Default Fallback)",
-   "creator": "Anthropic",
-   "from": "2026-11-09",
+   "name": "GPT-6.2 Astra (Max)",
+   "creator": "OpenAI",
+   "from": "2026-11-17",
    "to": null,
-   "days": 26,
+   "days": 23,
+   "current": true
+  },
+  {
+   "name": "Gemini 4 Neon (Xhigh)",
+   "creator": "Google",
+   "from": "2026-11-18",
+   "to": null,
+   "days": 22,
    "current": true
   },
   {
@@ -874,27 +890,11 @@
    "days": 21
   },
   {
-   "name": "GPT-6.2 Astra (Max)",
-   "creator": "OpenAI",
-   "from": "2026-11-17",
-   "to": null,
-   "days": 18,
-   "current": true
-  },
-  {
    "name": "Mistral Small 4 (Reasoning)",
    "creator": "Mistral",
    "from": "2026-03-16",
    "to": "2026-04-02",
    "days": 17
-  },
-  {
-   "name": "Gemini 4 Neon (Xhigh)",
-   "creator": "Google",
-   "from": "2026-11-18",
-   "to": null,
-   "days": 17,
-   "current": true
   },
   {
    "name": "Command A+",

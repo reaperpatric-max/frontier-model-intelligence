@@ -168,3 +168,6 @@
 2026-12-03,MiniCPM5-15B-A2.5B,MiniCPM5-15B-A2.5B,minicpm5-15b-a2-5b,OpenBMB,True,True,small,,,10.8546812447609,,,,,,,,,,,,,,,,0.0611111111111111,,,,,,,,,
 2026-12-04,Qwen4 35B A3B (Xhigh),Qwen4 35B A3B (xhigh),qwen4-35b-a3b,Alibaba,True,True,small,,,24.714610711491,,,,,,,,,,,0.763005780346821,,,,,0.0555555555555556,,,,,,,,,
 2026-12-05,Ling 3.2 Flash,Ling 3.2 Flash,ling-3-2-flash,InclusionAI,True,True,large,,,32.6594496648168,,,,,,,,,,,,,,,,0.116666666666667,,,,,,,,,
+2026-12-08,Muse Ember 1.1 (Max),Muse Ember 1.1 (max),muse-ember-1-1,Meta,False,True,small,,,40.76129367865,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-08,Solar Mini 4.5,Solar Mini 4.5,solar-mini-4-5,Upstage,False,True,small,,,24.4525809356459,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-10,Nanbeige4.3-3B,Nanbeige4.3-3B,nanbeige4-3-3b,Nanbeige,True,True,tiny,,,14.8909325648274,,,,,,,,,,,,,,,,,,,,,,,,,

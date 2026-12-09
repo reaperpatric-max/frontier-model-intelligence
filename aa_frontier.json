@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-08",
+ "generatedAt": "2026-12-09",
  "source": "artificialanalysis.ai",
- "modelCount": 169,
+ "modelCount": 172,
  "dateRange": [
   "2025-08-05",
-  "2026-12-05"
+  "2026-12-10"
  ],
  "frontier": [
   {
@@ -574,6 +574,28 @@
     "slug": "mistral-large-4",
     "creator": "Mistral",
     "isOpenWeights": true,
+    "isReasoning": true
+   }
+  ],
+  "Upstage": [
+   {
+    "date": "2026-08-06",
+    "intelligenceIndex": 14.1589,
+    "deltaVsPrevStep": null,
+    "model": "Solar Pro 4",
+    "slug": "solar-pro4",
+    "creator": "Upstage",
+    "isOpenWeights": false,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-08",
+    "intelligenceIndex": 24.4526,
+    "deltaVsPrevStep": 10.2937,
+    "model": "Solar Mini 4.5",
+    "slug": "solar-mini-4-5",
+    "creator": "Upstage",
+    "isOpenWeights": false,
     "isReasoning": true
    }
   ],
@@ -2128,6 +2150,33 @@
    "name": "Ling 3.2 Flash",
    "creator": "InclusionAI",
    "intel": 32.659,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Muse Ember 1.1 (Max)",
+   "creator": "Meta",
+   "intel": 40.761,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Solar Mini 4.5",
+   "creator": "Upstage",
+   "intel": 24.453,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-10",
+   "name": "Nanbeige4.3-3B",
+   "creator": "Nanbeige",
+   "intel": 14.891,
    "open": true,
    "est": null,
    "price": null

@@ -43,6 +43,8 @@ Mistral,2026-03-16,4.2972,,Mistral Small 4 (Reasoning),mistral-small-4,True,True
 Mistral,2026-04-29,4.6451,0.3479,Mistral Medium 3.5,mistral-medium-3-5,True,True
 Mistral,2026-10-06,25.2354,20.5903,Mistral Large 4 Preview,mistral-large-4-preview,False,True
 Mistral,2026-10-29,26.125,0.8896,Mistral Large 4 (High),mistral-large-4,True,True
+Upstage,2026-08-06,14.1589,,Solar Pro 4,solar-pro4,False,True
+Upstage,2026-12-08,24.4526,10.2937,Solar Mini 4.5,solar-mini-4-5,False,True
 NVIDIA,2026-03-16,1.8158,,NVIDIA Nemotron 3 Nano 4B,nvidia-nemotron-3-nano-4b,True,True
 NVIDIA,2026-06-04,11.7593,9.9435,Nemotron 3 Ultra 550B A55B (Reasoning),nvidia-nemotron-3-ultra-550b-a55b,True,True
 NVIDIA,2026-10-15,13.6203,1.861,Nemotron 3.5 Super VL,nemotron-3-5-super-vl,True,True
