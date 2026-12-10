@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-09",
+ "generatedAt": "2026-12-10",
  "source": "artificialanalysis.ai",
- "modelCount": 172,
+ "modelCount": 176,
  "dateRange": [
   "2025-08-05",
   "2026-12-10"
@@ -2129,10 +2129,46 @@
   },
   {
    "date": "2026-12-03",
+   "name": "MiniMax-M4 (Medium)",
+   "creator": "MiniMax",
+   "intel": 41.274,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-03",
+   "name": "MiniMax-M4 (Xhigh)",
+   "creator": "MiniMax",
+   "intel": 41.648,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-03",
    "name": "MiniCPM5-15B-A2.5B",
    "creator": "OpenBMB",
    "intel": 10.855,
    "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-03",
+   "name": "MiniMax-M4 (High)",
+   "creator": "MiniMax",
+   "intel": 40.234,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-03",
+   "name": "MiniMax-M4 (Low)",
+   "creator": "MiniMax",
+   "intel": 40.159,
+   "open": false,
    "est": null,
    "price": null
   },
