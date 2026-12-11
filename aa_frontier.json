@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-10",
+ "generatedAt": "2026-12-11",
  "source": "artificialanalysis.ai",
- "modelCount": 176,
+ "modelCount": 179,
  "dateRange": [
   "2025-08-05",
   "2026-12-10"
@@ -2169,6 +2169,33 @@
    "creator": "MiniMax",
    "intel": 40.159,
    "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Qwen4 35B A3B (High)",
+   "creator": "Alibaba",
+   "intel": 22.938,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Qwen4 35B A3B (Low)",
+   "creator": "Alibaba",
+   "intel": 22.826,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-04",
+   "name": "Qwen4 35B A3B (Non-reasoning)",
+   "creator": "Alibaba",
+   "intel": 13.695,
+   "open": true,
    "est": null,
    "price": null
   },
