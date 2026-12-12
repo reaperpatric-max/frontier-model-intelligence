@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-11",
+ "generatedAt": "2026-12-12",
  "source": "artificialanalysis.ai",
- "modelCount": 179,
+ "modelCount": 187,
  "dateRange": [
   "2025-08-05",
-  "2026-12-10"
+  "2026-12-11"
  ],
  "frontier": [
   {
@@ -198,6 +198,16 @@
     "deltaVsPrevStep": 5.3354,
     "model": "GPT-6.2 Astra (Max)",
     "slug": "gpt-6-2-astra",
+    "creator": "OpenAI",
+    "isOpenWeights": false,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-11",
+    "intelligenceIndex": 64.0301,
+    "deltaVsPrevStep": 1.8408,
+    "model": "GPT-6.3 Astra (Max)",
+    "slug": "gpt-6-3-astra",
     "creator": "OpenAI",
     "isOpenWeights": false,
     "isReasoning": true
@@ -500,6 +510,28 @@
     "slug": "deepseek-v4-1-flash-1017",
     "creator": "DeepSeek",
     "isOpenWeights": true,
+    "isReasoning": true
+   }
+  ],
+  "Reflection": [
+   {
+    "date": "2026-10-16",
+    "intelligenceIndex": 17.663,
+    "deltaVsPrevStep": null,
+    "model": "Beam 1.0",
+    "slug": "reflection-beam",
+    "creator": "Reflection",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-11",
+    "intelligenceIndex": 31.4193,
+    "deltaVsPrevStep": 13.7563,
+    "model": "Beam 2.0 (Pre-RL Checkpoint)",
+    "slug": "reflection-beam-2-0-pre-rl-checkpoint",
+    "creator": "Reflection",
+    "isOpenWeights": false,
     "isReasoning": true
    }
   ],
@@ -2241,6 +2273,78 @@
    "creator": "Nanbeige",
    "intel": 14.891,
    "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-11",
+   "name": "GPT-6.3 Astra (Low)",
+   "creator": "OpenAI",
+   "intel": 43.245,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-11",
+   "name": "GPT-6.3 Astra (Max)",
+   "creator": "OpenAI",
+   "intel": 64.03,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-11",
+   "name": "GPT-6.3 Astra (Xhigh)",
+   "creator": "OpenAI",
+   "intel": 62.166,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Nex N3-Flash-Preview (max)",
+   "creator": "MOSS AI",
+   "intel": 30.321,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-11",
+   "name": "GPT-6.3 Astra (Persistent)",
+   "creator": "OpenAI",
+   "intel": 62.964,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-11",
+   "name": "GPT-6.3 Astra (High)",
+   "creator": "OpenAI",
+   "intel": 61.052,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-11",
+   "name": "GPT-6.3 Astra (Medium)",
+   "creator": "OpenAI",
+   "intel": 57.242,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Beam 2.0 (Pre-RL Checkpoint)",
+   "creator": "Reflection",
+   "intel": 31.419,
+   "open": false,
    "est": null,
    "price": null
   }

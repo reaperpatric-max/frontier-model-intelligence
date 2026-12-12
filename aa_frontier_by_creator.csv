@@ -8,6 +8,7 @@ OpenAI,2025-08-05,3.8198,,gpt-oss-120b (High),gpt-oss-120b,True,True
 OpenAI,2026-07-09,32.2423,28.4225,GPT-5.6 Terra (Max),gpt-5-6-terra,False,True
 OpenAI,2026-09-03,56.8539,24.6116,GPT-6 Astra (Max),gpt-6-astra,False,True
 OpenAI,2026-11-17,62.1893,5.3354,GPT-6.2 Astra (Max),gpt-6-2-astra,False,True
+OpenAI,2026-12-11,64.0301,1.8408,GPT-6.3 Astra (Max),gpt-6-3-astra,False,True
 Google,2026-03-03,6.1568,,Gemini 3.1 Flash-Lite,gemini-3-1-flash-lite-preview,False,True
 Google,2026-07-21,11.6563,5.4995,Gemini 3.5 Flash-Lite,gemini-3-5-flash-lite,False,True
 Google,2026-09-02,30.6953,19.039,Gemini 3.8 Flash (High),gemini-3-8-flash,False,True
@@ -36,6 +37,8 @@ InclusionAI,2026-10-22,29.6547,,Ling 3.1 Flash 1019,ling-3-1-flash,True,True
 InclusionAI,2026-12-05,32.6594,3.0047,Ling 3.2 Flash,ling-3-2-flash,True,True
 DeepSeek,2026-08-13,23.0633,,DeepSeek V4 Pro 0813 (Max),deepseek-v4-pro,True,True
 DeepSeek,2026-10-17,32.4042,9.3409,DeepSeek V4.1 Flash 1017 (Max),deepseek-v4-1-flash-1017,True,True
+Reflection,2026-10-16,17.663,,Beam 1.0,reflection-beam,True,True
+Reflection,2026-12-11,31.4193,13.7563,Beam 2.0 (Pre-RL Checkpoint),reflection-beam-2-0-pre-rl-checkpoint,False,True
 Thinking Machines,2026-07-15,12.5287,,Inkling (Xhigh),inkling,True,True
 Thinking Machines,2026-07-30,12.9102,0.3815,Inkling Small,inkling-small,True,True
 Thinking Machines,2026-11-05,30.6792,17.769,Inkling 2 Small,inkling-2-small,True,True
