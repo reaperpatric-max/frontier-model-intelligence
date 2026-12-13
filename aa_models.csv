@@ -181,7 +181,7 @@
 2026-12-11,GPT-6.3 Astra (Low),GPT-6.3 Astra (low),gpt-6-3-astra-low,OpenAI,False,True,large,,,43.2449427404596,,,,,,,,,,,0.855491329479769,,,,,,,,,,,,,,
 2026-12-11,GPT-6.3 Astra (Max),GPT-6.3 Astra (max),gpt-6-3-astra,OpenAI,False,True,large,,,64.0301395661311,,,,,,,,,,,0.884971098265896,,,,,,,,,,,,,,
 2026-12-11,GPT-6.3 Astra (Xhigh),GPT-6.3 Astra (xhigh),gpt-6-3-astra-xhigh,OpenAI,False,True,large,,,62.1655488842943,,,,,,,,,,,0.877456647398844,,,,,,,,,,,,,,
-2026-12-11,Nex N3-Flash-Preview (max),Nex N3-Flash-Preview (max),nex-n3-flash-preview,MOSS AI,False,True,large,,,30.3212922123245,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-11,Nex N3-Flash-Preview (max),Nex N3-Flash-Preview (max),nex-n3-flash-preview,Shanghai Innovation Institute,False,True,large,,,30.3212922123245,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-11,GPT-6.3 Astra (Persistent),GPT-6.3 Astra (persistent),gpt-6-3-astra-persistent,OpenAI,False,True,large,,,62.9643205480681,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-11,GPT-6.3 Astra (High),GPT-6.3 Astra (high),gpt-6-3-astra-high,OpenAI,False,True,large,,,61.0519718589323,,,,,,,,,,,0.871676300578035,,,,,,,,,,,,,,
 2026-12-11,GPT-6.3 Astra (Medium),GPT-6.3 Astra (medium),gpt-6-3-astra-medium,OpenAI,False,True,large,,,57.2415063948594,,,,,,,,,,,0.857225433526012,,,,,,,,,,,,,,

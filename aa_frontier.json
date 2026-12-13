@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12",
+ "generatedAt": "2026-12-13",
  "source": "artificialanalysis.ai",
  "modelCount": 187,
  "dateRange": [
@@ -2306,7 +2306,7 @@
   {
    "date": "2026-12-11",
    "name": "Nex N3-Flash-Preview (max)",
-   "creator": "MOSS AI",
+   "creator": "Shanghai Innovation Institute",
    "intel": 30.321,
    "open": false,
    "est": null,
