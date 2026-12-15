@@ -263,10 +263,10 @@
    ]
   }
  ],
- "versionCount": 101,
+ "versionCount": 103,
  "dateRange": [
   "2025-08-05",
-  "2026-12-11"
+  "2026-12-14"
  ],
  "cadence": {
   "n": 13,
@@ -781,11 +781,11 @@
  ],
  "tenure": {
   "n": 24,
-  "median": 31.0,
-  "mean": 49.9,
+  "median": 32.0,
+  "mean": 50.3,
   "p25": 15,
   "p75": 56,
-  "min": 0,
+  "min": 1,
   "max": 267
  },
  "tenures": [
@@ -860,19 +860,19 @@
    "days": 35
   },
   {
+   "name": "Claude Fable 5.2 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "from": "2026-11-09",
+   "to": null,
+   "days": 35,
+   "current": true
+  },
+  {
    "name": "GPT-5.6 Luna (Max)",
    "creator": "OpenAI",
    "from": "2026-07-09",
    "to": "2026-08-12",
    "days": 34
-  },
-  {
-   "name": "Claude Fable 5.2 (Max, Default Fallback)",
-   "creator": "Anthropic",
-   "from": "2026-11-09",
-   "to": null,
-   "days": 32,
-   "current": true
   },
   {
    "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
@@ -893,7 +893,7 @@
    "creator": "OpenAI",
    "from": "2026-11-17",
    "to": null,
-   "days": 24,
+   "days": 27,
    "current": true
   },
   {
@@ -939,6 +939,14 @@
    "days": 6
   },
   {
+   "name": "GPT-6.3 Astra (Max)",
+   "creator": "OpenAI",
+   "from": "2026-12-11",
+   "to": null,
+   "days": 3,
+   "current": true
+  },
+  {
    "name": "Gemma 4 31B (Reasoning)",
    "creator": "Google",
    "from": "2026-04-02",
@@ -951,14 +959,6 @@
    "from": "2026-09-02",
    "to": "2026-09-03",
    "days": 1
-  },
-  {
-   "name": "GPT-6.3 Astra (Max)",
-   "creator": "OpenAI",
-   "from": "2026-12-11",
-   "to": null,
-   "days": 0,
-   "current": true
   }
  ],
  "snaps": [

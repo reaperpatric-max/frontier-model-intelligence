@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-14",
+ "generatedAt": "2026-12-15",
  "source": "artificialanalysis.ai",
- "modelCount": 187,
+ "modelCount": 189,
  "dateRange": [
   "2025-08-05",
-  "2026-12-11"
+  "2026-12-14"
  ],
  "frontier": [
   {
@@ -425,6 +425,38 @@
     "isReasoning": true
    }
   ],
+  "DeepSeek": [
+   {
+    "date": "2026-08-13",
+    "intelligenceIndex": 23.0633,
+    "deltaVsPrevStep": null,
+    "model": "DeepSeek V4 Pro 0813 (Max)",
+    "slug": "deepseek-v4-pro",
+    "creator": "DeepSeek",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-10-17",
+    "intelligenceIndex": 32.4042,
+    "deltaVsPrevStep": 9.3409,
+    "model": "DeepSeek V4.1 Flash 1017 (Max)",
+    "slug": "deepseek-v4-1-flash-1017",
+    "creator": "DeepSeek",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-14",
+    "intelligenceIndex": 40.6424,
+    "deltaVsPrevStep": 8.2382,
+    "model": "DeepSeek V4.1 Flash 1214 (Max)",
+    "slug": "deepseek-v4-1-flash",
+    "creator": "DeepSeek",
+    "isOpenWeights": true,
+    "isReasoning": true
+   }
+  ],
   "StepFun": [
    {
     "date": "2026-09-18",
@@ -487,28 +519,6 @@
     "model": "Ling 3.2 Flash",
     "slug": "ling-3-2-flash",
     "creator": "InclusionAI",
-    "isOpenWeights": true,
-    "isReasoning": true
-   }
-  ],
-  "DeepSeek": [
-   {
-    "date": "2026-08-13",
-    "intelligenceIndex": 23.0633,
-    "deltaVsPrevStep": null,
-    "model": "DeepSeek V4 Pro 0813 (Max)",
-    "slug": "deepseek-v4-pro",
-    "creator": "DeepSeek",
-    "isOpenWeights": true,
-    "isReasoning": true
-   },
-   {
-    "date": "2026-10-17",
-    "intelligenceIndex": 32.4042,
-    "deltaVsPrevStep": 9.3409,
-    "model": "DeepSeek V4.1 Flash 1017 (Max)",
-    "slug": "deepseek-v4-1-flash-1017",
-    "creator": "DeepSeek",
     "isOpenWeights": true,
     "isReasoning": true
    }
@@ -760,6 +770,15 @@
    "name": "MiniMax-M3",
    "creator": "MiniMax",
    "intel": 19.048,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-06-03",
+   "name": "Gemma 4 12B (Reasoning)",
+   "creator": "Google",
+   "intel": 3.433,
    "open": true,
    "est": null,
    "price": null
@@ -2345,6 +2364,15 @@
    "creator": "Reflection",
    "intel": 31.419,
    "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-14",
+   "name": "DeepSeek V4.1 Flash 1214 (Max)",
+   "creator": "DeepSeek",
+   "intel": 40.642,
+   "open": true,
    "est": null,
    "price": null
   }
