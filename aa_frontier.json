@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16",
+ "generatedAt": "2026-12-17",
  "source": "artificialanalysis.ai",
  "modelCount": 189,
  "dateRange": [
@@ -403,14 +403,14 @@
     "isReasoning": true
    }
   ],
-  "Z AI": [
+  "Z.ai": [
    {
     "date": "2026-08-18",
     "intelligenceIndex": 31.5524,
     "deltaVsPrevStep": null,
     "model": "GLM-5.3 (Max)",
     "slug": "glm-5-3",
-    "creator": "Z AI",
+    "creator": "Z.ai",
     "isOpenWeights": true,
     "isReasoning": true
    },
@@ -420,7 +420,7 @@
     "deltaVsPrevStep": 10.1295,
     "model": "GLM-5.4 (Max)",
     "slug": "glm-5-4",
-    "creator": "Z AI",
+    "creator": "Z.ai",
     "isOpenWeights": false,
     "isReasoning": true
    }
@@ -1002,7 +1002,7 @@
   {
    "date": "2026-08-18",
    "name": "GLM-5.3 (Low)",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "intel": 23.108,
    "open": true,
    "est": null,
@@ -1011,7 +1011,7 @@
   {
    "date": "2026-08-18",
    "name": "GLM-5.3 (Max)",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "intel": 31.552,
    "open": true,
    "est": null,
@@ -1020,7 +1020,7 @@
   {
    "date": "2026-08-26",
    "name": "GLM-5.3-Flash (Max)",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "intel": 27.743,
    "open": true,
    "est": null,
@@ -2145,7 +2145,7 @@
   {
    "date": "2026-12-02",
    "name": "GLM-5.4 (Low)",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "intel": 31.019,
    "open": false,
    "est": null,
@@ -2154,7 +2154,7 @@
   {
    "date": "2026-12-02",
    "name": "GLM-5.4 (High)",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "intel": 35.856,
    "open": false,
    "est": null,
@@ -2163,7 +2163,7 @@
   {
    "date": "2026-12-02",
    "name": "GLM-5.4 (Max)",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "intel": 41.682,
    "open": false,
    "est": null,

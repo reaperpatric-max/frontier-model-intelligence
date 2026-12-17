@@ -451,7 +451,7 @@
    "gaps": []
   },
   {
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "n": 0,
    "median": null,
    "mean": null,
@@ -665,7 +665,7 @@
   {
    "date": "2026-08-18",
    "entered": "GLM-5.3 (Max)",
-   "enteredCreator": "Z AI",
+   "enteredCreator": "Z.ai",
    "enteredIntel": 31.5524,
    "exited": "Grok 4.6 (Xhigh)",
    "exitedCreator": "SpaceXAI",
@@ -677,7 +677,7 @@
    "enteredCreator": "Anthropic",
    "enteredIntel": 50.0408,
    "exited": "GLM-5.3 (Max)",
-   "exitedCreator": "Z AI",
+   "exitedCreator": "Z.ai",
    "gapDays": 14
   },
   {
@@ -926,7 +926,7 @@
   },
   {
    "name": "GLM-5.3 (Max)",
-   "creator": "Z AI",
+   "creator": "Z.ai",
    "from": "2026-08-18",
    "to": "2026-09-01",
    "days": 14
@@ -1202,7 +1202,7 @@
     },
     {
      "name": "GLM-5.3 (Max)",
-     "creator": "Z AI",
+     "creator": "Z.ai",
      "intel": 31.5524
     }
    ]
@@ -1417,7 +1417,7 @@
   "MiniMax": 1,
   "NVIDIA": 1,
   "SpaceXAI": 1,
-  "Z AI": 1,
+  "Z.ai": 1,
   "Meta": 1
  },
  "raw": {
@@ -1446,7 +1446,7 @@
    "MiniMax": [],
    "NVIDIA": [],
    "SpaceXAI": [],
-   "Z AI": [],
+   "Z.ai": [],
    "Meta": []
   },
   "seatGaps": [
