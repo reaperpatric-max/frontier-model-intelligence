@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-17",
+ "generatedAt": "2026-12-18",
  "source": "artificialanalysis.ai",
- "modelCount": 189,
+ "modelCount": 191,
  "dateRange": [
   "2025-08-05",
-  "2026-12-14"
+  "2026-12-17"
  ],
  "frontier": [
   {
@@ -479,6 +479,58 @@
     "isReasoning": true
    }
   ],
+  "Mistral": [
+   {
+    "date": "2026-03-16",
+    "intelligenceIndex": 4.2972,
+    "deltaVsPrevStep": null,
+    "model": "Mistral Small 4 (Reasoning)",
+    "slug": "mistral-small-4",
+    "creator": "Mistral",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-04-29",
+    "intelligenceIndex": 4.6451,
+    "deltaVsPrevStep": 0.3479,
+    "model": "Mistral Medium 3.5",
+    "slug": "mistral-medium-3-5",
+    "creator": "Mistral",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-10-06",
+    "intelligenceIndex": 25.2354,
+    "deltaVsPrevStep": 20.5903,
+    "model": "Mistral Large 4 Preview",
+    "slug": "mistral-large-4-preview",
+    "creator": "Mistral",
+    "isOpenWeights": false,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-10-29",
+    "intelligenceIndex": 26.125,
+    "deltaVsPrevStep": 0.8896,
+    "model": "Mistral Large 4 (High)",
+    "slug": "mistral-large-4",
+    "creator": "Mistral",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-17",
+    "intelligenceIndex": 40.376,
+    "deltaVsPrevStep": 14.251,
+    "model": "Mistral 5 Flash (Max)",
+    "slug": "mistral-5-0-flash",
+    "creator": "Mistral",
+    "isOpenWeights": true,
+    "isReasoning": true
+   }
+  ],
   "SpaceXAI": [
    {
     "date": "2026-08-12",
@@ -573,48 +625,6 @@
     "model": "Inkling 2 Small",
     "slug": "inkling-2-small",
     "creator": "Thinking Machines",
-    "isOpenWeights": true,
-    "isReasoning": true
-   }
-  ],
-  "Mistral": [
-   {
-    "date": "2026-03-16",
-    "intelligenceIndex": 4.2972,
-    "deltaVsPrevStep": null,
-    "model": "Mistral Small 4 (Reasoning)",
-    "slug": "mistral-small-4",
-    "creator": "Mistral",
-    "isOpenWeights": true,
-    "isReasoning": true
-   },
-   {
-    "date": "2026-04-29",
-    "intelligenceIndex": 4.6451,
-    "deltaVsPrevStep": 0.3479,
-    "model": "Mistral Medium 3.5",
-    "slug": "mistral-medium-3-5",
-    "creator": "Mistral",
-    "isOpenWeights": true,
-    "isReasoning": true
-   },
-   {
-    "date": "2026-10-06",
-    "intelligenceIndex": 25.2354,
-    "deltaVsPrevStep": 20.5903,
-    "model": "Mistral Large 4 Preview",
-    "slug": "mistral-large-4-preview",
-    "creator": "Mistral",
-    "isOpenWeights": false,
-    "isReasoning": true
-   },
-   {
-    "date": "2026-10-29",
-    "intelligenceIndex": 26.125,
-    "deltaVsPrevStep": 0.8896,
-    "model": "Mistral Large 4 (High)",
-    "slug": "mistral-large-4",
-    "creator": "Mistral",
     "isOpenWeights": true,
     "isReasoning": true
    }
@@ -2372,6 +2382,24 @@
    "name": "DeepSeek V4.1 Flash 1214 (Max)",
    "creator": "DeepSeek",
    "intel": 40.642,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Mistral 5 Flash (Max)",
+   "creator": "Mistral",
+   "intel": 40.376,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-17",
+   "name": "Mistral 5 Nano (Max)",
+   "creator": "Mistral",
+   "intel": 35.643,
    "open": true,
    "est": null,
    "price": null

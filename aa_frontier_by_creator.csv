@@ -34,6 +34,11 @@ DeepSeek,2026-10-17,32.4042,9.3409,DeepSeek V4.1 Flash 1017 (Max),deepseek-v4-1-
 DeepSeek,2026-12-14,40.6424,8.2382,DeepSeek V4.1 Flash 1214 (Max),deepseek-v4-1-flash,True,True
 StepFun,2026-09-18,28.5162,,Step 5 Preview,step-5-preview,True,True
 StepFun,2026-11-30,40.3986,11.8824,Step 5,step-5,False,True
+Mistral,2026-03-16,4.2972,,Mistral Small 4 (Reasoning),mistral-small-4,True,True
+Mistral,2026-04-29,4.6451,0.3479,Mistral Medium 3.5,mistral-medium-3-5,True,True
+Mistral,2026-10-06,25.2354,20.5903,Mistral Large 4 Preview,mistral-large-4-preview,False,True
+Mistral,2026-10-29,26.125,0.8896,Mistral Large 4 (High),mistral-large-4,True,True
+Mistral,2026-12-17,40.376,14.251,Mistral 5 Flash (Max),mistral-5-0-flash,True,True
 SpaceXAI,2026-08-12,31.0288,,Grok 4.6 (Xhigh),grok-4-6-xhigh,False,True
 SpaceXAI,2026-09-21,35.3663,4.3375,Grok 4.7 (Xhigh),grok-4-7,False,True
 InclusionAI,2026-10-22,29.6547,,Ling 3.1 Flash 1019,ling-3-1-flash,True,True
@@ -43,10 +48,6 @@ Reflection,2026-12-11,31.4193,13.7563,Beam 2.0 (Pre-RL Checkpoint),reflection-be
 Thinking Machines,2026-07-15,12.5287,,Inkling (Xhigh),inkling,True,True
 Thinking Machines,2026-07-30,12.9102,0.3815,Inkling Small,inkling-small,True,True
 Thinking Machines,2026-11-05,30.6792,17.769,Inkling 2 Small,inkling-2-small,True,True
-Mistral,2026-03-16,4.2972,,Mistral Small 4 (Reasoning),mistral-small-4,True,True
-Mistral,2026-04-29,4.6451,0.3479,Mistral Medium 3.5,mistral-medium-3-5,True,True
-Mistral,2026-10-06,25.2354,20.5903,Mistral Large 4 Preview,mistral-large-4-preview,False,True
-Mistral,2026-10-29,26.125,0.8896,Mistral Large 4 (High),mistral-large-4,True,True
 Upstage,2026-08-06,14.1589,,Solar Pro 4,solar-pro4,False,True
 Upstage,2026-12-08,24.4526,10.2937,Solar Mini 4.5,solar-mini-4-5,False,True
 NVIDIA,2026-03-16,1.8158,,NVIDIA Nemotron 3 Nano 4B,nvidia-nemotron-3-nano-4b,True,True

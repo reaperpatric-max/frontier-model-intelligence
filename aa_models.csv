@@ -188,3 +188,5 @@
 2026-12-11,GPT-6.3 Astra (Medium),GPT-6.3 Astra (medium),gpt-6-3-astra-medium,OpenAI,False,True,large,,,57.2415063948594,,,,,,,,,,,0.857225433526012,,,,,,,,,,,,,,
 2026-12-11,Beam 2.0 (Pre-RL Checkpoint),Beam 2.0 (Pre-RL Checkpoint),reflection-beam-2-0-pre-rl-checkpoint,Reflection,False,True,,,,31.4192550100397,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-14,DeepSeek V4.1 Flash 1214 (Max),DeepSeek V4.1 Flash 1214 (max),deepseek-v4-1-flash,DeepSeek,True,True,large,,,40.6424255197576,,,,,,,,,,,,,,,,0.322222222222222,,,,,,,,,
+2026-12-17,Mistral 5 Flash (Max),Mistral 5 Flash (max),mistral-5-0-flash,Mistral,True,True,large,,,40.3759719427351,,,,,,,,,,,0.816763005780347,,,,,0.305555555555556,,,,,,,,,
+2026-12-17,Mistral 5 Nano (Max),Mistral 5 Nano (max),mistral-5-0-nano,Mistral,True,True,medium,,,35.6428770910356,,,,,,,,,,,0.784393063583815,,,,,,,,,,,,,,
