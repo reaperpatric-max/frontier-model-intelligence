@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-21",
+ "generatedAt": "2026-12-22",
  "source": "artificialanalysis.ai",
- "modelCount": 96,
+ "modelCount": 110,
  "dateRange": [
   "2026-05-20",
-  "2026-12-18"
+  "2026-12-21"
  ],
  "frontier": [
   {
@@ -66,6 +66,16 @@
    "creator": "Anthropic",
    "isOpenWeights": false,
    "isReasoning": true
+  },
+  {
+   "date": "2026-12-21",
+   "intelligenceIndex": 64.8221,
+   "deltaVsPrevStep": 3.2011,
+   "model": "Claude Opus 5.6 (Max, Default Fallback)",
+   "slug": "claude-opus-5-6",
+   "creator": "Anthropic",
+   "isOpenWeights": false,
+   "isReasoning": true
   }
  ],
  "frontierByCreator": {
@@ -86,6 +96,16 @@
     "deltaVsPrevStep": 6.4884,
     "model": "Claude Fable 5.2 (Max, Default Fallback)",
     "slug": "claude-fable-5-2",
+    "creator": "Anthropic",
+    "isOpenWeights": false,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-21",
+    "intelligenceIndex": 64.8221,
+    "deltaVsPrevStep": 3.2011,
+    "model": "Claude Opus 5.6 (Max, Default Fallback)",
+    "slug": "claude-opus-5-6",
     "creator": "Anthropic",
     "isOpenWeights": false,
     "isReasoning": true
@@ -562,7 +582,7 @@
   },
   {
    "date": "2026-10-23",
-   "name": "Kimi K3.1 Pro",
+   "name": "Kimi K3.1 Pro (Max)",
    "creator": "Kimi",
    "intel": 43.057,
    "open": true,
@@ -958,6 +978,15 @@
   },
   {
    "date": "2026-12-08",
+   "name": "Muse Ember 1.1 (High)",
+   "creator": "Meta",
+   "intel": 33.574,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-08",
    "name": "Muse Ember 1.1 (Max)",
    "creator": "Meta",
    "intel": 37.087,
@@ -970,6 +999,15 @@
    "name": "Solar Mini 4.5",
    "creator": "Upstage",
    "intel": 22.706,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-08",
+   "name": "Muse Ember 1.1 (Xhigh)",
+   "creator": "Meta",
+   "intel": 35.438,
    "open": false,
    "est": null,
    "price": null
@@ -1105,6 +1143,114 @@
    "name": "Gemini Helium (Xhigh)",
    "creator": "Google",
    "intel": 54.761,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 45.924,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 58.912,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 59.14,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 57.398,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 54.25,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 61.985,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "SubQ Savant 1.5",
+   "creator": "Subquadratic",
+   "intel": 37.421,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Claude Opus 5.6 (High, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 61.202,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Kimi K3.2 Flash",
+   "creator": "Kimi",
+   "intel": 42.858,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Claude Opus 5.6 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 64.822,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Claude Opus 5.6 (Low, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 58.707,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 49.066,
    "open": false,
    "est": null,
    "price": null

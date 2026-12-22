@@ -1,6 +1,7 @@
 ﻿creator,date,intelligenceIndex,deltaVsPrevStep,model,slug,isOpenWeights,isReasoning
 Anthropic,2026-09-22,55.1326,,"Claude Opus 5.5 (Max, Default Fallback)",claude-opus-5-5,False,True
 Anthropic,2026-11-09,61.621,6.4884,"Claude Fable 5.2 (Max, Default Fallback)",claude-fable-5-2,False,True
+Anthropic,2026-12-21,64.8221,3.2011,"Claude Opus 5.6 (Max, Default Fallback)",claude-opus-5-6,False,True
 OpenAI,2026-09-22,24.3862,,GPT-6 Luna (Max),gpt-6-luna,False,True
 OpenAI,2026-10-26,46.9859,22.5997,GPT-6.1 Terra (Max),gpt-6-1-terra,False,True
 OpenAI,2026-11-17,53.8089,6.823,GPT-6.2 Sol (Max),gpt-6-2-sol,False,True

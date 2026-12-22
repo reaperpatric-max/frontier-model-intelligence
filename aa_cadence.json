@@ -204,33 +204,44 @@
   },
   {
    "month": "2026-12",
-   "n": 1,
-   "median": 46,
-   "mean": 46.0,
-   "roll3": 33,
-   "frontierEnd": 61.62,
-   "frontierDelta": 0.0,
-   "refreshCount": 0,
-   "refreshModels": [],
+   "n": 2,
+   "median": 44.0,
+   "mean": 44.0,
+   "roll3": 37.5,
+   "frontierEnd": 64.82,
+   "frontierDelta": 3.201,
+   "refreshCount": 1,
+   "refreshModels": [
+    {
+     "name": "Claude Opus 5.6 (Max, Default Fallback)",
+     "creator": "Anthropic",
+     "intel": 64.82
+    }
+   ],
    "events": [
     {
      "creator": "OpenAI",
      "gap": 46,
      "to": "2026-12-11"
+    },
+    {
+     "creator": "Anthropic",
+     "gap": 42,
+     "to": "2026-12-21"
     }
    ]
   }
  ],
- "versionCount": 43,
+ "versionCount": 47,
  "dateRange": [
   "2026-05-20",
-  "2026-12-18"
+  "2026-12-21"
  ],
  "cadence": {
-  "n": 7,
-  "median": 21,
-  "mean": 28.3,
-  "p25": 6,
+  "n": 8,
+  "median": 27.0,
+  "mean": 30.0,
+  "p25": 9,
   "p75": 46,
   "min": 6,
   "max": 63
@@ -246,7 +257,7 @@
    "label": "1–2 个月",
    "lo": 31,
    "hi": 60,
-   "count": 2
+   "count": 3
   },
   {
    "label": "2–3 个月",
@@ -274,18 +285,18 @@
   }
  ],
  "seat": {
-  "n": 13,
-  "median": 12,
-  "mean": 15.8,
+  "n": 14,
+  "median": 11.0,
+  "mean": 15.4,
   "p25": 5,
   "p75": 20,
   "min": 1,
   "max": 62
  },
  "leader": {
-  "n": 5,
-  "median": 26,
-  "mean": 34.6,
+  "n": 6,
+  "median": 34.0,
+  "mean": 35.8,
   "p25": 1,
   "p75": 48,
   "min": 1,
@@ -294,10 +305,10 @@
  "byYear": [
   {
    "year": 2026,
-   "n": 7,
-   "median": 21,
-   "mean": 28.3,
-   "p25": 6,
+   "n": 8,
+   "median": 27.0,
+   "mean": 30.0,
+   "p25": 9,
    "p75": 46,
    "min": 6,
    "max": 63
@@ -306,17 +317,18 @@
  "byCreator": [
   {
    "creator": "Anthropic",
-   "n": 3,
-   "median": 9,
-   "mean": 16.0,
+   "n": 4,
+   "median": 21.0,
+   "mean": 22.5,
    "min": 6,
-   "max": 33,
-   "lastDate": "2026-11-09",
-   "lastGap": 33,
+   "max": 42,
+   "lastDate": "2026-12-21",
+   "lastGap": 42,
    "gaps": [
     6,
     9,
-    33
+    33,
+    42
    ]
   },
   {
@@ -436,6 +448,12 @@
    "from": "2026-10-26",
    "to": "2026-12-11",
    "gap": 46
+  },
+  {
+   "creator": "Anthropic",
+   "from": "2026-11-09",
+   "to": "2026-12-21",
+   "gap": 42
   }
  ],
  "changelog": [
@@ -564,9 +582,23 @@
    "exited": "Claude Opus 5.5 (Max, Default Fallback)",
    "exitedCreator": "Anthropic",
    "gapDays": 23
+  },
+  {
+   "date": "2026-12-21",
+   "entered": "Claude Opus 5.6 (Max, Default Fallback)",
+   "enteredCreator": "Anthropic",
+   "enteredIntel": 64.8221,
+   "exited": "Gemini 4 Neon (Xhigh)",
+   "exitedCreator": "Google",
+   "gapDays": 10
   }
  ],
  "finalTop": [
+  {
+   "name": "Claude Opus 5.6 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "intel": 64.8221
+  },
   {
    "name": "Claude Fable 5.2 (Max, Default Fallback)",
    "creator": "Anthropic",
@@ -576,20 +608,15 @@
    "name": "GPT-6.3 Astra (Max)",
    "creator": "OpenAI",
    "intel": 61.4583
-  },
-  {
-   "name": "Gemini 4 Neon (Xhigh)",
-   "creator": "Google",
-   "intel": 59.1047
   }
  ],
  "tenure": {
-  "n": 15,
-  "median": 27,
-  "mean": 35.6,
+  "n": 16,
+  "median": 24.0,
+  "mean": 33.9,
   "p25": 7,
   "p75": 42,
-  "min": 2,
+  "min": 0,
   "max": 124
  },
  "tenures": [
@@ -633,16 +660,15 @@
    "creator": "Anthropic",
    "from": "2026-11-09",
    "to": null,
-   "days": 39,
+   "days": 42,
    "current": true
   },
   {
    "name": "Gemini 4 Neon (Xhigh)",
    "creator": "Google",
    "from": "2026-11-18",
-   "to": null,
-   "days": 30,
-   "current": true
+   "to": "2026-12-21",
+   "days": 33
   },
   {
    "name": "GLM-5.3-Flash (Max)",
@@ -673,19 +699,19 @@
    "days": 14
   },
   {
+   "name": "GPT-6.3 Astra (Max)",
+   "creator": "OpenAI",
+   "from": "2026-12-11",
+   "to": null,
+   "days": 10,
+   "current": true
+  },
+  {
    "name": "MiMo-V2.6-Pro",
    "creator": "Xiaomi",
    "from": "2026-09-21",
    "to": "2026-09-28",
    "days": 7
-  },
-  {
-   "name": "GPT-6.3 Astra (Max)",
-   "creator": "OpenAI",
-   "from": "2026-12-11",
-   "to": null,
-   "days": 7,
-   "current": true
   },
   {
    "name": "Claude Haiku 5.5 (Max)",
@@ -700,6 +726,14 @@
    "from": "2026-10-26",
    "to": "2026-10-28",
    "days": 2
+  },
+  {
+   "name": "Claude Opus 5.6 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "from": "2026-12-21",
+   "to": null,
+   "days": 0,
+   "current": true
   }
  ],
  "snaps": [
@@ -967,10 +1001,30 @@
      "intel": 59.1047
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "top": [
+    {
+     "name": "Claude Opus 5.6 (Max, Default Fallback)",
+     "creator": "Anthropic",
+     "intel": 64.8221
+    },
+    {
+     "name": "Claude Fable 5.2 (Max, Default Fallback)",
+     "creator": "Anthropic",
+     "intel": 61.621
+    },
+    {
+     "name": "GPT-6.3 Astra (Max)",
+     "creator": "OpenAI",
+     "intel": 61.4583
+    }
+   ]
   }
  ],
  "seatCount": {
-  "Anthropic": 4,
+  "Anthropic": 5,
   "Cohere": 2,
   "Meta": 2,
   "OpenAI": 2,
@@ -991,7 +1045,8 @@
    "Anthropic": [
     6,
     9,
-    33
+    33,
+    42
    ],
    "OpenAI": [
     46
@@ -1013,14 +1068,16 @@
    2,
    12,
    9,
-   23
+   23,
+   10
   ],
   "leaderGaps": [
    82,
    16,
    26,
    1,
-   48
+   48,
+   42
   ]
  }
 }
