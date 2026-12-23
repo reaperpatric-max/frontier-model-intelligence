@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22",
+ "generatedAt": "2026-12-23",
  "source": "artificialanalysis.ai",
  "modelCount": 110,
  "dateRange": [
@@ -1221,7 +1221,7 @@
   },
   {
    "date": "2026-12-21",
-   "name": "Kimi K3.2 Flash",
+   "name": "Kimi K3.2 Flash (Max)",
    "creator": "Kimi",
    "intel": 42.858,
    "open": false,

@@ -105,7 +105,7 @@
 2026-12-21,"Claude Opus 5.6 (Xhigh, Default Fallback)",Claude Opus 5.6 (xhigh),claude-opus-5-6-xhigh,Anthropic,False,True,large,,,61.9853089762242,,,1719.88,,,,,,,,,,,,,,,,,,,,,,
 2026-12-21,SubQ Savant 1.5,SubQ Savant 1.5,subq-savant-1-5,Subquadratic,False,True,medium,,,37.4212601659118,,,,,,,,,,,,,,,,0.188888888888889,,,,,,,,,
 2026-12-21,"Claude Opus 5.6 (High, Default Fallback)",Claude Opus 5.6 (high),claude-opus-5-6-high,Anthropic,False,True,large,,,61.2017898455013,,,1685.36,,,,,,,,,,,,,,,,,,,,,,
-2026-12-21,Kimi K3.2 Flash,Kimi K3.2 Flash,kimi-k3-2-flash,Kimi,False,True,,,,42.8581305411021,,,,,,,,,,,0.827745664739884,,,,,,,,,,,,,,
+2026-12-21,Kimi K3.2 Flash (Max),Kimi K3.2 Flash (Max),kimi-k3-2-flash,Kimi,False,True,medium,,,42.8581305411021,,,,,,,,,,,0.827745664739884,,,,,0.255555555555556,,,,,,,,,
 2026-12-21,"Claude Opus 5.6 (Max, Default Fallback)",Claude Opus 5.6 (max),claude-opus-5-6,Anthropic,False,True,large,,,64.8220829086377,,,1768.84,,,,,,,,,,,,,0.588888888888889,,,,,,,,,
 2026-12-21,"Claude Opus 5.6 (Low, Default Fallback)",Claude Opus 5.6 (low),claude-opus-5-6-low,Anthropic,False,True,large,,,58.7071304407288,,,1658.33,,,,,,,,,,,,,,,,,,,,,,
 2026-12-21,"Claude Sonnet 5.6 (Medium, Default Fallback)",Claude Sonnet 5.6 (medium),claude-sonnet-5-6-medium,Anthropic,False,True,large,,,49.0657375386896,,,1612.44,,,,,,,,,,,,,,,,,,,,,,
