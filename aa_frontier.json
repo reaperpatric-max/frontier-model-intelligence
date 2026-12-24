@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-23",
+ "generatedAt": "2026-12-24",
  "source": "artificialanalysis.ai",
- "modelCount": 110,
+ "modelCount": 111,
  "dateRange": [
   "2026-05-20",
   "2026-12-21"
@@ -39,8 +39,8 @@
   },
   {
    "date": "2026-09-21",
-   "intelligenceIndex": 34.0058,
-   "deltaVsPrevStep": 8.1094,
+   "intelligenceIndex": 34.3926,
+   "deltaVsPrevStep": 8.4962,
    "model": "Grok 4.7 (Xhigh)",
    "slug": "grok-4-7",
    "creator": "SpaceXAI",
@@ -50,7 +50,7 @@
   {
    "date": "2026-09-22",
    "intelligenceIndex": 55.1326,
-   "deltaVsPrevStep": 21.1268,
+   "deltaVsPrevStep": 20.74,
    "model": "Claude Opus 5.5 (Max, Default Fallback)",
    "slug": "claude-opus-5-5",
    "creator": "Anthropic",
@@ -58,9 +58,19 @@
    "isReasoning": true
   },
   {
+   "date": "2026-10-28",
+   "intelligenceIndex": 55.3159,
+   "deltaVsPrevStep": 0.1833,
+   "model": "Gemini 4 Carbon (High)",
+   "slug": "gemini-4-carbon",
+   "creator": "Google",
+   "isOpenWeights": false,
+   "isReasoning": true
+  },
+  {
    "date": "2026-11-09",
-   "intelligenceIndex": 61.621,
-   "deltaVsPrevStep": 6.4884,
+   "intelligenceIndex": 61.8858,
+   "deltaVsPrevStep": 6.5699,
    "model": "Claude Fable 5.2 (Max, Default Fallback)",
    "slug": "claude-fable-5-2",
    "creator": "Anthropic",
@@ -69,8 +79,8 @@
   },
   {
    "date": "2026-12-21",
-   "intelligenceIndex": 64.8221,
-   "deltaVsPrevStep": 3.2011,
+   "intelligenceIndex": 65.2297,
+   "deltaVsPrevStep": 3.3439,
    "model": "Claude Opus 5.6 (Max, Default Fallback)",
    "slug": "claude-opus-5-6",
    "creator": "Anthropic",
@@ -92,8 +102,8 @@
    },
    {
     "date": "2026-11-09",
-    "intelligenceIndex": 61.621,
-    "deltaVsPrevStep": 6.4884,
+    "intelligenceIndex": 61.8858,
+    "deltaVsPrevStep": 6.7532,
     "model": "Claude Fable 5.2 (Max, Default Fallback)",
     "slug": "claude-fable-5-2",
     "creator": "Anthropic",
@@ -102,8 +112,8 @@
    },
    {
     "date": "2026-12-21",
-    "intelligenceIndex": 64.8221,
-    "deltaVsPrevStep": 3.2011,
+    "intelligenceIndex": 65.2297,
+    "deltaVsPrevStep": 3.3439,
     "model": "Claude Opus 5.6 (Max, Default Fallback)",
     "slug": "claude-opus-5-6",
     "creator": "Anthropic",
@@ -124,8 +134,8 @@
    },
    {
     "date": "2026-10-26",
-    "intelligenceIndex": 46.9859,
-    "deltaVsPrevStep": 22.5997,
+    "intelligenceIndex": 47.0573,
+    "deltaVsPrevStep": 22.6711,
     "model": "GPT-6.1 Terra (Max)",
     "slug": "gpt-6-1-terra",
     "creator": "OpenAI",
@@ -135,7 +145,7 @@
    {
     "date": "2026-11-17",
     "intelligenceIndex": 53.8089,
-    "deltaVsPrevStep": 6.823,
+    "deltaVsPrevStep": 6.7516,
     "model": "GPT-6.2 Sol (Max)",
     "slug": "gpt-6-2-sol",
     "creator": "OpenAI",
@@ -156,7 +166,7 @@
   "Google": [
    {
     "date": "2026-10-28",
-    "intelligenceIndex": 55.1225,
+    "intelligenceIndex": 55.3159,
     "deltaVsPrevStep": null,
     "model": "Gemini 4 Carbon (High)",
     "slug": "gemini-4-carbon",
@@ -166,8 +176,8 @@
    },
    {
     "date": "2026-11-18",
-    "intelligenceIndex": 59.1047,
-    "deltaVsPrevStep": 3.9822,
+    "intelligenceIndex": 59.3904,
+    "deltaVsPrevStep": 4.0745,
     "model": "Gemini 4 Neon (Xhigh)",
     "slug": "gemini-4-neon",
     "creator": "Google",
@@ -197,10 +207,32 @@
     "isReasoning": true
    }
   ],
+  "Kimi": [
+   {
+    "date": "2026-10-23",
+    "intelligenceIndex": 43.1575,
+    "deltaVsPrevStep": null,
+    "model": "Kimi K3.1 Pro (Max)",
+    "slug": "kimi-k3-1-pro",
+    "creator": "Kimi",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-21",
+    "intelligenceIndex": 43.6525,
+    "deltaVsPrevStep": 0.495,
+    "model": "Kimi K3.2 Flash (Max)",
+    "slug": "kimi-k3-2-flash",
+    "creator": "Kimi",
+    "isOpenWeights": false,
+    "isReasoning": true
+   }
+  ],
   "DeepSeek": [
    {
     "date": "2026-10-17",
-    "intelligenceIndex": 31.2286,
+    "intelligenceIndex": 31.3715,
     "deltaVsPrevStep": null,
     "model": "DeepSeek V4.1 Flash 1017 (Max)",
     "slug": "deepseek-v4-1-flash-1017",
@@ -210,8 +242,8 @@
    },
    {
     "date": "2026-12-14",
-    "intelligenceIndex": 37.6697,
-    "deltaVsPrevStep": 6.4411,
+    "intelligenceIndex": 39.565,
+    "deltaVsPrevStep": 8.1935,
     "model": "DeepSeek V4.1 Flash 1214 (Max)",
     "slug": "deepseek-v4-1-flash",
     "creator": "DeepSeek",
@@ -237,7 +269,7 @@
     "model": "GLM-5.4 (Max)",
     "slug": "glm-5-4",
     "creator": "Z.ai",
-    "isOpenWeights": false,
+    "isOpenWeights": true,
     "isReasoning": true
    }
   ],
@@ -254,8 +286,8 @@
    },
    {
     "date": "2026-12-17",
-    "intelligenceIndex": 36.6653,
-    "deltaVsPrevStep": 12.2614,
+    "intelligenceIndex": 36.7368,
+    "deltaVsPrevStep": 12.3329,
     "model": "Mistral 5 Flash (Max)",
     "slug": "mistral-5-0-flash",
     "creator": "Mistral",
@@ -305,7 +337,7 @@
    "date": "2026-09-21",
    "name": "Grok 4.7 (Low)",
    "creator": "SpaceXAI",
-   "intel": 27.813,
+   "intel": 27.885,
    "open": false,
    "est": null,
    "price": null
@@ -314,7 +346,7 @@
    "date": "2026-09-21",
    "name": "MiMo-V2.6-Pro",
    "creator": "Xiaomi",
-   "intel": 27.426,
+   "intel": 27.477,
    "open": true,
    "est": null,
    "price": null
@@ -323,7 +355,7 @@
    "date": "2026-09-21",
    "name": "Grok 4.7 (High)",
    "creator": "SpaceXAI",
-   "intel": 33.307,
+   "intel": 33.694,
    "open": false,
    "est": null,
    "price": null
@@ -332,7 +364,7 @@
    "date": "2026-09-21",
    "name": "Grok 4.7 (Xhigh)",
    "creator": "SpaceXAI",
-   "intel": 34.006,
+   "intel": 34.393,
    "open": false,
    "est": null,
    "price": null
@@ -467,7 +499,7 @@
    "date": "2026-09-28",
    "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
    "creator": "Anthropic",
-   "intel": 51.958,
+   "intel": 52.202,
    "open": false,
    "est": null,
    "price": null
@@ -512,7 +544,7 @@
    "date": "2026-10-07",
    "name": "Claude Haiku 5.5 (Max)",
    "creator": "Anthropic",
-   "intel": 34.051,
+   "intel": 34.152,
    "open": false,
    "est": null,
    "price": null
@@ -530,7 +562,7 @@
    "date": "2026-10-12",
    "name": "Muse Wonder (High)",
    "creator": "Meta",
-   "intel": 36.136,
+   "intel": 36.737,
    "open": false,
    "est": null,
    "price": null
@@ -548,7 +580,7 @@
    "date": "2026-10-12",
    "name": "Muse Wonder (Max)",
    "creator": "Meta",
-   "intel": 39.882,
+   "intel": 40.31,
    "open": false,
    "est": null,
    "price": null
@@ -575,7 +607,7 @@
    "date": "2026-10-17",
    "name": "DeepSeek V4.1 Flash 1017 (Max)",
    "creator": "DeepSeek",
-   "intel": 31.229,
+   "intel": 31.371,
    "open": true,
    "est": null,
    "price": null
@@ -584,7 +616,7 @@
    "date": "2026-10-23",
    "name": "Kimi K3.1 Pro (Max)",
    "creator": "Kimi",
-   "intel": 43.057,
+   "intel": 43.158,
    "open": true,
    "est": null,
    "price": null
@@ -593,7 +625,7 @@
    "date": "2026-10-26",
    "name": "GPT-6.1 Terra (Non-reasoning)",
    "creator": "OpenAI",
-   "intel": 28.209,
+   "intel": 28.259,
    "open": false,
    "est": null,
    "price": null
@@ -602,7 +634,7 @@
    "date": "2026-10-26",
    "name": "GPT-6.1 Terra (Max)",
    "creator": "OpenAI",
-   "intel": 46.986,
+   "intel": 47.057,
    "open": false,
    "est": null,
    "price": null
@@ -647,7 +679,7 @@
    "date": "2026-10-28",
    "name": "Gemini 4 Carbon (Medium)",
    "creator": "Google",
-   "intel": 53.395,
+   "intel": 53.466,
    "open": false,
    "est": null,
    "price": null
@@ -656,7 +688,7 @@
    "date": "2026-10-28",
    "name": "Gemini 4 Carbon (High)",
    "creator": "Google",
-   "intel": 55.122,
+   "intel": 55.316,
    "open": false,
    "est": null,
    "price": null
@@ -665,7 +697,7 @@
    "date": "2026-10-28",
    "name": "Gemini 4 Carbon (Low)",
    "creator": "Google",
-   "intel": 50.217,
+   "intel": 50.289,
    "open": false,
    "est": null,
    "price": null
@@ -692,7 +724,7 @@
    "date": "2026-11-05",
    "name": "Inkling 2 Small",
    "creator": "Thinking Machines",
-   "intel": 27.761,
+   "intel": 27.883,
    "open": true,
    "est": null,
    "price": null
@@ -701,7 +733,7 @@
    "date": "2026-11-09",
    "name": "Claude Fable 5.2 (Medium, Default Fallback)",
    "creator": "Anthropic",
-   "intel": 53.538,
+   "intel": 53.639,
    "open": false,
    "est": null,
    "price": null
@@ -710,7 +742,7 @@
    "date": "2026-11-09",
    "name": "Claude Fable 5.2 (Max, Default Fallback)",
    "creator": "Anthropic",
-   "intel": 61.621,
+   "intel": 61.886,
    "open": false,
    "est": null,
    "price": null
@@ -719,7 +751,7 @@
    "date": "2026-11-09",
    "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
    "creator": "Anthropic",
-   "intel": 58.985,
+   "intel": 59.036,
    "open": false,
    "est": null,
    "price": null
@@ -755,7 +787,7 @@
    "date": "2026-11-12",
    "name": "Gemini 4 Hydrogen (Xhigh)",
    "creator": "Google",
-   "intel": 49.929,
+   "intel": 50.887,
    "open": false,
    "est": null,
    "price": null
@@ -764,7 +796,7 @@
    "date": "2026-11-12",
    "name": "Gemini 4 Hydrogen (High)",
    "creator": "Google",
-   "intel": 46.773,
+   "intel": 47.273,
    "open": false,
    "est": null,
    "price": null
@@ -773,7 +805,7 @@
    "date": "2026-11-12",
    "name": "Gemini 4 Hydrogen (Medium)",
    "creator": "Google",
-   "intel": 35.98,
+   "intel": 36.388,
    "open": false,
    "est": null,
    "price": null
@@ -791,7 +823,7 @@
    "date": "2026-11-16",
    "name": "Qwen4 Max",
    "creator": "Alibaba",
-   "intel": 39.238,
+   "intel": 39.44,
    "open": false,
    "est": null,
    "price": null
@@ -863,7 +895,7 @@
    "date": "2026-11-18",
    "name": "Gemini 4 Neon (Xhigh)",
    "creator": "Google",
-   "intel": 59.105,
+   "intel": 59.39,
    "open": false,
    "est": null,
    "price": null
@@ -899,7 +931,7 @@
    "date": "2026-11-30",
    "name": "Step 5",
    "creator": "StepFun",
-   "intel": 36.45,
+   "intel": 36.551,
    "open": false,
    "est": null,
    "price": null
@@ -908,7 +940,7 @@
    "date": "2026-12-01",
    "name": "Amazon Ergo",
    "creator": "Amazon",
-   "intel": 34.83,
+   "intel": 35.074,
    "open": true,
    "est": null,
    "price": null
@@ -918,7 +950,7 @@
    "name": "GLM-5.4 (Low)",
    "creator": "Z.ai",
    "intel": 26.548,
-   "open": false,
+   "open": true,
    "est": null,
    "price": null
   },
@@ -927,7 +959,7 @@
    "name": "GLM-5.4 (Max)",
    "creator": "Z.ai",
    "intel": 37.173,
-   "open": false,
+   "open": true,
    "est": null,
    "price": null
   },
@@ -935,7 +967,7 @@
    "date": "2026-12-03",
    "name": "MiniMax-M4 (Max)",
    "creator": "MiniMax",
-   "intel": 42.713,
+   "intel": 43.394,
    "open": false,
    "est": null,
    "price": null
@@ -944,7 +976,7 @@
    "date": "2026-12-03",
    "name": "MiniMax-M4 (Low)",
    "creator": "MiniMax",
-   "intel": 36.882,
+   "intel": 37.828,
    "open": false,
    "est": null,
    "price": null
@@ -962,7 +994,7 @@
    "date": "2026-12-04",
    "name": "Qwen4 35B A3B (Xhigh)",
    "creator": "Alibaba",
-   "intel": 23.918,
+   "intel": 23.968,
    "open": true,
    "est": null,
    "price": null
@@ -971,7 +1003,7 @@
    "date": "2026-12-05",
    "name": "Ling 3.2 Flash",
    "creator": "InclusionAI",
-   "intel": 29.467,
+   "intel": 29.538,
    "open": true,
    "est": null,
    "price": null
@@ -980,7 +1012,7 @@
    "date": "2026-12-08",
    "name": "Muse Ember 1.1 (High)",
    "creator": "Meta",
-   "intel": 33.574,
+   "intel": 33.788,
    "open": false,
    "est": null,
    "price": null
@@ -989,7 +1021,7 @@
    "date": "2026-12-08",
    "name": "Muse Ember 1.1 (Max)",
    "creator": "Meta",
-   "intel": 37.087,
+   "intel": 37.373,
    "open": false,
    "est": null,
    "price": null
@@ -998,7 +1030,7 @@
    "date": "2026-12-08",
    "name": "Solar Mini 4.5",
    "creator": "Upstage",
-   "intel": 22.706,
+   "intel": 22.756,
    "open": false,
    "est": null,
    "price": null
@@ -1007,7 +1039,7 @@
    "date": "2026-12-08",
    "name": "Muse Ember 1.1 (Xhigh)",
    "creator": "Meta",
-   "intel": 35.438,
+   "intel": 35.703,
    "open": false,
    "est": null,
    "price": null
@@ -1041,6 +1073,15 @@
   },
   {
    "date": "2026-12-11",
+   "name": "GPT-6.3 Astra (Persistent)",
+   "creator": "OpenAI",
+   "intel": 60.748,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-11",
    "name": "GPT-6.3 Astra (High)",
    "creator": "OpenAI",
    "intel": 57.64,
@@ -1061,7 +1102,7 @@
    "date": "2026-12-14",
    "name": "DeepSeek V4.1 Flash 1214 (Max)",
    "creator": "DeepSeek",
-   "intel": 37.67,
+   "intel": 39.565,
    "open": true,
    "est": null,
    "price": null
@@ -1070,7 +1111,7 @@
    "date": "2026-12-14",
    "name": "DeepSeek V4.1 Flash 1214 (High)",
    "creator": "DeepSeek",
-   "intel": 35.59,
+   "intel": 37.434,
    "open": true,
    "est": null,
    "price": null
@@ -1079,7 +1120,7 @@
    "date": "2026-12-17",
    "name": "Mistral 5 Flash (Max)",
    "creator": "Mistral",
-   "intel": 36.665,
+   "intel": 36.737,
    "open": true,
    "est": null,
    "price": null
@@ -1088,7 +1129,7 @@
    "date": "2026-12-17",
    "name": "Mistral 5 Nano (Max)",
    "creator": "Mistral",
-   "intel": 33.28,
+   "intel": 33.524,
    "open": true,
    "est": null,
    "price": null
@@ -1097,7 +1138,7 @@
    "date": "2026-12-18",
    "name": "Gemini Helium (High)",
    "creator": "Google",
-   "intel": 49.811,
+   "intel": 50.076,
    "open": false,
    "est": null,
    "price": null
@@ -1142,7 +1183,7 @@
    "date": "2026-12-18",
    "name": "Gemini Helium (Xhigh)",
    "creator": "Google",
-   "intel": 54.761,
+   "intel": 55.312,
    "open": false,
    "est": null,
    "price": null
@@ -1169,7 +1210,7 @@
    "date": "2026-12-21",
    "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
    "creator": "Anthropic",
-   "intel": 59.14,
+   "intel": 59.308,
    "open": false,
    "est": null,
    "price": null
@@ -1196,7 +1237,7 @@
    "date": "2026-12-21",
    "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
    "creator": "Anthropic",
-   "intel": 61.985,
+   "intel": 62.057,
    "open": false,
    "est": null,
    "price": null
@@ -1205,7 +1246,7 @@
    "date": "2026-12-21",
    "name": "SubQ Savant 1.5",
    "creator": "Subquadratic",
-   "intel": 37.421,
+   "intel": 37.522,
    "open": false,
    "est": null,
    "price": null
@@ -1223,7 +1264,7 @@
    "date": "2026-12-21",
    "name": "Kimi K3.2 Flash (Max)",
    "creator": "Kimi",
-   "intel": 42.858,
+   "intel": 43.653,
    "open": false,
    "est": null,
    "price": null
@@ -1232,7 +1273,7 @@
    "date": "2026-12-21",
    "name": "Claude Opus 5.6 (Max, Default Fallback)",
    "creator": "Anthropic",
-   "intel": 64.822,
+   "intel": 65.23,
    "open": false,
    "est": null,
    "price": null
