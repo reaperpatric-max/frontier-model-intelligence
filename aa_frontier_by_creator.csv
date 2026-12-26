@@ -12,6 +12,8 @@ Meta,2026-08-10,6.0619,,Muse Glimmer (High),muse-glimmer,True,True
 Meta,2026-10-12,46.4893,40.4274,Muse Wonder Full (Max),muse-wonder-full,False,True
 Kimi,2026-10-23,43.1575,,Kimi K3.1 Pro (Max),kimi-k3-1-pro,True,True
 Kimi,2026-12-21,43.6525,0.495,Kimi K3.2 Flash (Max),kimi-k3-2-flash,False,True
+InclusionAI,2026-12-05,29.5381,,Ling 3.2 Flash,ling-3-2-flash,True,True
+InclusionAI,2026-12-25,41.1037,11.5656,Ling 3.3 Flash,ling-3-3-flash,True,True
 DeepSeek,2026-10-17,31.3715,,DeepSeek V4.1 Flash 1017 (Max),deepseek-v4-1-flash-1017,True,True
 DeepSeek,2026-12-14,39.565,8.1935,DeepSeek V4.1 Flash 1214 (Max),deepseek-v4-1-flash,True,True
 Z.ai,2026-08-26,25.8964,,GLM-5.3-Flash (Max),glm-5-3-flash,True,True

@@ -233,10 +233,10 @@
    ]
   }
  ],
- "versionCount": 47,
+ "versionCount": 48,
  "dateRange": [
   "2026-05-20",
-  "2026-12-21"
+  "2026-12-25"
  ],
  "cadence": {
   "n": 7,
@@ -598,10 +598,10 @@
  "tenure": {
   "n": 15,
   "median": 33,
-  "mean": 36.2,
+  "mean": 37.0,
   "p25": 7,
-  "p75": 44,
-  "min": 0,
+  "p75": 46,
+  "min": 2,
   "max": 124
  },
  "tenures": [
@@ -627,6 +627,14 @@
    "days": 57
   },
   {
+   "name": "Claude Fable 5.2 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "from": "2026-11-09",
+   "to": null,
+   "days": 46,
+   "current": true
+  },
+  {
    "name": "Gemini 4 Carbon (High)",
    "creator": "Google",
    "from": "2026-10-28",
@@ -646,14 +654,6 @@
    "from": "2026-09-28",
    "to": "2026-11-09",
    "days": 42
-  },
-  {
-   "name": "Claude Fable 5.2 (Max, Default Fallback)",
-   "creator": "Anthropic",
-   "from": "2026-11-09",
-   "to": null,
-   "days": 42,
-   "current": true
   },
   {
    "name": "Gemini 4 Neon (Xhigh)",
@@ -688,7 +688,7 @@
    "creator": "OpenAI",
    "from": "2026-12-11",
    "to": null,
-   "days": 10,
+   "days": 14,
    "current": true
   },
   {
@@ -699,19 +699,19 @@
    "days": 7
   },
   {
+   "name": "Claude Opus 5.6 (Max, Default Fallback)",
+   "creator": "Anthropic",
+   "from": "2026-12-21",
+   "to": null,
+   "days": 4,
+   "current": true
+  },
+  {
    "name": "GPT-6.1 Terra (Max)",
    "creator": "OpenAI",
    "from": "2026-10-26",
    "to": "2026-10-28",
    "days": 2
-  },
-  {
-   "name": "Claude Opus 5.6 (Max, Default Fallback)",
-   "creator": "Anthropic",
-   "from": "2026-12-21",
-   "to": null,
-   "days": 0,
-   "current": true
   }
  ],
  "snaps": [

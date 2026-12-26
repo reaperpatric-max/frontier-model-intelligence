@@ -110,3 +110,4 @@
 2026-12-21,"Claude Opus 5.6 (Max, Default Fallback)",Claude Opus 5.6 (max),claude-opus-5-6,Anthropic,False,True,large,,,65.2297308162856,,,1768.84,,,,,,,,,,,,,0.588888888888889,,,,,,,,,
 2026-12-21,"Claude Opus 5.6 (Low, Default Fallback)",Claude Opus 5.6 (low),claude-opus-5-6-low,Anthropic,False,True,large,,,58.7071304407288,,,1658.33,,,,,,,,,,,,,,,,,,,,,,
 2026-12-21,"Claude Sonnet 5.6 (Medium, Default Fallback)",Claude Sonnet 5.6 (medium),claude-sonnet-5-6-medium,Anthropic,False,True,large,,,49.0657375386896,,,1612.44,,,,,,,,,,,,,,,,,,,,,,
+2026-12-25,Ling 3.3 Flash,Ling 3.3 Flash,ling-3-3-flash,InclusionAI,True,True,large,,,41.1036552121003,,,,,,,,,,,,,,,,,,,,,,,,,

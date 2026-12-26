@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-25",
+ "generatedAt": "2026-12-26",
  "source": "artificialanalysis.ai",
- "modelCount": 111,
+ "modelCount": 112,
  "dateRange": [
   "2026-05-20",
-  "2026-12-21"
+  "2026-12-25"
  ],
  "frontier": [
   {
@@ -226,6 +226,28 @@
     "slug": "kimi-k3-2-flash",
     "creator": "Kimi",
     "isOpenWeights": false,
+    "isReasoning": true
+   }
+  ],
+  "InclusionAI": [
+   {
+    "date": "2026-12-05",
+    "intelligenceIndex": 29.5381,
+    "deltaVsPrevStep": null,
+    "model": "Ling 3.2 Flash",
+    "slug": "ling-3-2-flash",
+    "creator": "InclusionAI",
+    "isOpenWeights": true,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-25",
+    "intelligenceIndex": 41.1037,
+    "deltaVsPrevStep": 11.5656,
+    "model": "Ling 3.3 Flash",
+    "slug": "ling-3-3-flash",
+    "creator": "InclusionAI",
+    "isOpenWeights": true,
     "isReasoning": true
    }
   ],
@@ -1293,6 +1315,15 @@
    "creator": "Anthropic",
    "intel": 49.066,
    "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-25",
+   "name": "Ling 3.3 Flash",
+   "creator": "InclusionAI",
+   "intel": 41.104,
+   "open": true,
    "est": null,
    "price": null
   }
