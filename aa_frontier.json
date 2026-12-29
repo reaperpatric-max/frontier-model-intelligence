@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-28",
+ "generatedAt": "2026-12-29",
  "source": "artificialanalysis.ai",
- "modelCount": 112,
+ "modelCount": 118,
  "dateRange": [
   "2026-05-20",
   "2026-12-25"
@@ -1122,6 +1122,24 @@
   },
   {
    "date": "2026-12-14",
+   "name": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+   "creator": "DeepSeek",
+   "intel": 25.32,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-14",
+   "name": "DeepSeek V4.1 Flash 1214 (Low)",
+   "creator": "DeepSeek",
+   "intel": 35.371,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-14",
    "name": "DeepSeek V4.1 Flash 1214 (Max)",
    "creator": "DeepSeek",
    "intel": 39.565,
@@ -1212,6 +1230,15 @@
   },
   {
    "date": "2026-12-21",
+   "name": "Kimi K3.2 Flash (Low)",
+   "creator": "Kimi",
+   "intel": 27.87,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
    "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
    "creator": "Anthropic",
    "intel": 45.924,
@@ -1275,6 +1302,24 @@
   },
   {
    "date": "2026-12-21",
+   "name": "Kimi K3.2 Flash (Medium)",
+   "creator": "Kimi",
+   "intel": 33.106,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Kimi K3.2 Flash (High)",
+   "creator": "Kimi",
+   "intel": 39.468,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
    "name": "Claude Opus 5.6 (High, Default Fallback)",
    "creator": "Anthropic",
    "intel": 61.202,
@@ -1305,6 +1350,15 @@
    "name": "Claude Opus 5.6 (Low, Default Fallback)",
    "creator": "Anthropic",
    "intel": 58.707,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-21",
+   "name": "Kimi K3.2 Flash (Xhigh)",
+   "creator": "Kimi",
+   "intel": 40.681,
    "open": false,
    "est": null,
    "price": null
