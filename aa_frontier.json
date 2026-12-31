@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30",
+ "generatedAt": "2026-12-31",
  "source": "artificialanalysis.ai",
- "modelCount": 118,
+ "modelCount": 119,
  "dateRange": [
   "2026-05-20",
-  "2026-12-25"
+  "2026-12-30"
  ],
  "frontier": [
   {
@@ -1377,6 +1377,15 @@
    "name": "Ling 3.3 Flash",
    "creator": "InclusionAI",
    "intel": 41.104,
+   "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-30",
+   "name": "Xing4.1-flash",
+   "creator": "China Telecom AI",
+   "intel": 32.627,
    "open": true,
    "est": null,
    "price": null

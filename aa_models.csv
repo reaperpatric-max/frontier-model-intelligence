@@ -116,4 +116,5 @@
 2026-12-21,"Claude Opus 5.6 (Low, Default Fallback)",Claude Opus 5.6 (low),claude-opus-5-6-low,Anthropic,False,True,large,,,58.7071304407288,,,1658.33,,,,,,,,,,,,,,,,,,,,,,
 2026-12-21,Kimi K3.2 Flash (Xhigh),Kimi K3.2 Flash (xhigh),kimi-k3-2-flash-xhigh,Kimi,False,True,medium,,,40.6808312612742,,,,,,,,,,,,,,,,,,,,,,,,,
 2026-12-21,"Claude Sonnet 5.6 (Medium, Default Fallback)",Claude Sonnet 5.6 (medium),claude-sonnet-5-6-medium,Anthropic,False,True,large,,,49.0657375386896,,,1612.44,,,,,,,,,,,,,,,,,,,,,,
-2026-12-25,Ling 3.3 Flash,Ling 3.3 Flash,ling-3-3-flash,InclusionAI,True,True,large,,,41.1036552121003,,,,,,,,,,,,,,,,,,,,,,,,,
+2026-12-25,Ling 3.3 Flash,Ling 3.3 Flash,ling-3-3-flash,InclusionAI,True,True,large,,,41.1036552121003,,,,,,,,,,,,,,,,0.266666666666667,,,,,,,,,
+2026-12-30,Xing4.1-flash,Xing4.1-flash,xing4-1-flash,China Telecom AI,True,True,large,,,32.627147510915,,,,,,,,,,,,,,,,,,,,,,,,,
