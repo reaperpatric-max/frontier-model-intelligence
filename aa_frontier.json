@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-31",
+ "generatedAt": "2027-01-01",
  "source": "artificialanalysis.ai",
- "modelCount": 119,
+ "modelCount": 123,
  "dateRange": [
   "2026-05-20",
-  "2026-12-30"
+  "2026-12-31"
  ],
  "frontier": [
   {
@@ -43,7 +43,7 @@
    "deltaVsPrevStep": 8.4962,
    "model": "Grok 4.7 (Xhigh)",
    "slug": "grok-4-7",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "isOpenWeights": false,
    "isReasoning": true
   },
@@ -159,6 +159,28 @@
     "model": "GPT-6.3 Astra (Max)",
     "slug": "gpt-6-3-astra",
     "creator": "OpenAI",
+    "isOpenWeights": false,
+    "isReasoning": true
+   }
+  ],
+  "SpaceX": [
+   {
+    "date": "2026-09-21",
+    "intelligenceIndex": 34.3926,
+    "deltaVsPrevStep": null,
+    "model": "Grok 4.7 (Xhigh)",
+    "slug": "grok-4-7",
+    "creator": "SpaceX",
+    "isOpenWeights": false,
+    "isReasoning": true
+   },
+   {
+    "date": "2026-12-31",
+    "intelligenceIndex": 59.7771,
+    "deltaVsPrevStep": 25.3845,
+    "model": "Grok 5 (High)",
+    "slug": "grok-5-high",
+    "creator": "SpaceX",
     "isOpenWeights": false,
     "isReasoning": true
    }
@@ -358,7 +380,7 @@
   {
    "date": "2026-09-21",
    "name": "Grok 4.7 (Low)",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "intel": 27.885,
    "open": false,
    "est": null,
@@ -376,7 +398,7 @@
   {
    "date": "2026-09-21",
    "name": "Grok 4.7 (High)",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "intel": 33.694,
    "open": false,
    "est": null,
@@ -385,7 +407,7 @@
   {
    "date": "2026-09-21",
    "name": "Grok 4.7 (Xhigh)",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "intel": 34.393,
    "open": false,
    "est": null,
@@ -1383,10 +1405,46 @@
   },
   {
    "date": "2026-12-30",
-   "name": "Xing4.1-flash",
+   "name": "Xing4.1-Flash",
    "creator": "China Telecom AI",
    "intel": 32.627,
    "open": true,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Grok 5 (High)",
+   "creator": "SpaceX",
+   "intel": 59.777,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Grok 5 (Medium)",
+   "creator": "SpaceX",
+   "intel": 56.77,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Grok 5 (Max)",
+   "creator": "SpaceX",
+   "intel": 59.638,
+   "open": false,
+   "est": null,
+   "price": null
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Grok 5 (Low)",
+   "creator": "SpaceX",
+   "intel": 47.719,
+   "open": false,
    "est": null,
    "price": null
   }

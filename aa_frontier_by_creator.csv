@@ -6,6 +6,8 @@ OpenAI,2026-09-22,24.3862,,GPT-6 Luna (Max),gpt-6-luna,False,True
 OpenAI,2026-10-26,47.0573,22.6711,GPT-6.1 Terra (Max),gpt-6-1-terra,False,True
 OpenAI,2026-11-17,53.8089,6.7516,GPT-6.2 Sol (Max),gpt-6-2-sol,False,True
 OpenAI,2026-12-11,61.4583,7.6494,GPT-6.3 Astra (Max),gpt-6-3-astra,False,True
+SpaceX,2026-09-21,34.3926,,Grok 4.7 (Xhigh),grok-4-7,False,True
+SpaceX,2026-12-31,59.7771,25.3845,Grok 5 (High),grok-5-high,False,True
 Google,2026-10-28,55.3159,,Gemini 4 Carbon (High),gemini-4-carbon,False,True
 Google,2026-11-18,59.3904,4.0745,Gemini 4 Neon (Xhigh),gemini-4-neon,False,True
 Meta,2026-08-10,6.0619,,Muse Glimmer (High),muse-glimmer,True,True

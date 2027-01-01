@@ -133,7 +133,7 @@
    "refreshModels": [
     {
      "name": "Grok 4.7 (Xhigh)",
-     "creator": "SpaceXAI",
+     "creator": "SpaceX",
      "intel": 34.39
     },
     {
@@ -233,10 +233,10 @@
    ]
   }
  ],
- "versionCount": 49,
+ "versionCount": 50,
  "dateRange": [
   "2026-05-20",
-  "2026-12-30"
+  "2026-12-31"
  ],
  "cadence": {
   "n": 7,
@@ -395,7 +395,7 @@
    "gaps": []
   },
   {
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "n": 0,
    "median": null,
    "mean": null,
@@ -490,7 +490,7 @@
   {
    "date": "2026-09-21",
    "entered": "Grok 4.7 (Xhigh)",
-   "enteredCreator": "SpaceXAI",
+   "enteredCreator": "SpaceX",
    "enteredIntel": 34.3926,
    "exited": "Command A+、Muse Glimmer (High)",
    "exitedCreator": "Cohere、Meta",
@@ -520,7 +520,7 @@
    "enteredCreator": "Meta",
    "enteredIntel": 46.4893,
    "exited": "Grok 4.7 (Xhigh)",
-   "exitedCreator": "SpaceXAI",
+   "exitedCreator": "SpaceX",
    "gapDays": 14
   },
   {
@@ -598,9 +598,9 @@
  "tenure": {
   "n": 15,
   "median": 33,
-  "mean": 38.0,
-  "p25": 9,
-  "p75": 51,
+  "mean": 38.2,
+  "p25": 10,
+  "p75": 52,
   "min": 2,
   "max": 124
  },
@@ -631,7 +631,7 @@
    "creator": "Anthropic",
    "from": "2026-11-09",
    "to": null,
-   "days": 51,
+   "days": 52,
    "current": true
   },
   {
@@ -671,7 +671,7 @@
   },
   {
    "name": "Grok 4.7 (Xhigh)",
-   "creator": "SpaceXAI",
+   "creator": "SpaceX",
    "from": "2026-09-21",
    "to": "2026-10-12",
    "days": 21
@@ -681,7 +681,7 @@
    "creator": "OpenAI",
    "from": "2026-12-11",
    "to": null,
-   "days": 19,
+   "days": 20,
    "current": true
   },
   {
@@ -696,7 +696,7 @@
    "creator": "Anthropic",
    "from": "2026-12-21",
    "to": null,
-   "days": 9,
+   "days": 10,
    "current": true
   },
   {
@@ -785,7 +785,7 @@
    "top": [
     {
      "name": "Grok 4.7 (Xhigh)",
-     "creator": "SpaceXAI",
+     "creator": "SpaceX",
      "intel": 34.3926
     },
     {
@@ -810,7 +810,7 @@
     },
     {
      "name": "Grok 4.7 (Xhigh)",
-     "creator": "SpaceXAI",
+     "creator": "SpaceX",
      "intel": 34.3926
     },
     {
@@ -835,7 +835,7 @@
     },
     {
      "name": "Grok 4.7 (Xhigh)",
-     "creator": "SpaceXAI",
+     "creator": "SpaceX",
      "intel": 34.3926
     }
    ]
@@ -988,7 +988,7 @@
   "OpenAI": 2,
   "Google": 2,
   "Z.ai": 1,
-  "SpaceXAI": 1
+  "SpaceX": 1
  },
  "raw": {
   "creatorGaps": {
@@ -999,7 +999,7 @@
     63
    ],
    "Z.ai": [],
-   "SpaceXAI": [],
+   "SpaceX": [],
    "Anthropic": [
     6,
     42,
